@@ -1,0 +1,6644 @@
+{
+ "groups": [
+  {
+   "id": "fuselage",
+   "label": "Fuselage",
+   "children": [
+    {
+     "label": "Sections",
+     "children": [
+      {
+       "part": "fuselage_1",
+       "label": "Fuselage 1"
+      },
+      {
+       "part": "fuselage_2",
+       "label": "Fuselage 2"
+      },
+      {
+       "part": "fuselage_3",
+       "label": "Fuselage 3"
+      },
+      {
+       "part": "fuselage_4",
+       "label": "Fuselage 4"
+      },
+      {
+       "part": "fuselage_5",
+       "label": "Fuselage 5"
+      },
+      {
+       "label": "Fuselage 6",
+       "children": [
+        {
+         "part": "fuselage_6",
+         "label": "Fuselage 6"
+        },
+        {
+         "part": "fuselage_fin_tip",
+         "label": "Fuselage fin tip"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Hatch",
+     "children": [
+      {
+       "part": "hatch_latch",
+       "label": "Hatch latch"
+      },
+      {
+       "part": "hatch_pin_right",
+       "label": "Hatch pin right"
+      },
+      {
+       "part": "hatch_pin_left",
+       "label": "Hatch pin left"
+      },
+      {
+       "part": "hatch_front",
+       "label": "Hatch front"
+      },
+      {
+       "part": "hatch_rear",
+       "label": "Hatch rear"
+      }
+     ]
+    },
+    {
+     "label": "Frame",
+     "children": [
+      {
+       "part": "frame_pod",
+       "label": "Frame pod"
+      },
+      {
+       "part": "frame_thrust_plate",
+       "label": "Frame thrust plate"
+      },
+      {
+       "part": "frame_rail_left",
+       "label": "Frame rail left"
+      },
+      {
+       "part": "frame_rail_right",
+       "label": "Frame rail right"
+      },
+      {
+       "part": "frame_esc_floor",
+       "label": "Frame esc floor"
+      },
+      {
+       "part": "frame_deck",
+       "label": "Frame deck"
+      },
+      {
+       "part": "frame_front_stop",
+       "label": "Frame front stop"
+      },
+      {
+       "part": "frame_rear_stop",
+       "label": "Frame rear stop"
+      },
+      {
+       "part": "frame_receiver_floor",
+       "label": "Frame receiver floor"
+      }
+     ]
+    },
+    {
+     "part": "cowl",
+     "label": "Cowl"
+    },
+    {
+     "label": "Engine",
+     "children": [
+      {
+       "label": "Case",
+       "children": [
+        {
+         "part": "engine_crankcase",
+         "label": "Engine crankcase"
+        },
+        {
+         "part": "engine_nose_case",
+         "label": "Engine nose case"
+        }
+       ]
+      },
+      {
+       "label": "Barrels",
+       "children": [
+        {
+         "part": "engine_barrel_front_1",
+         "label": "Engine barrel front 1"
+        },
+        {
+         "part": "engine_barrel_back_1",
+         "label": "Engine barrel back 1"
+        },
+        {
+         "part": "engine_barrel_front_2",
+         "label": "Engine barrel front 2"
+        },
+        {
+         "part": "engine_barrel_back_2",
+         "label": "Engine barrel back 2"
+        },
+        {
+         "part": "engine_barrel_front_3",
+         "label": "Engine barrel front 3"
+        },
+        {
+         "part": "engine_barrel_back_3",
+         "label": "Engine barrel back 3"
+        },
+        {
+         "part": "engine_barrel_front_4",
+         "label": "Engine barrel front 4"
+        },
+        {
+         "part": "engine_barrel_back_4",
+         "label": "Engine barrel back 4"
+        },
+        {
+         "part": "engine_barrel_front_5",
+         "label": "Engine barrel front 5"
+        },
+        {
+         "part": "engine_barrel_back_5",
+         "label": "Engine barrel back 5"
+        },
+        {
+         "part": "engine_barrel_front_6",
+         "label": "Engine barrel front 6"
+        },
+        {
+         "part": "engine_barrel_back_6",
+         "label": "Engine barrel back 6"
+        },
+        {
+         "part": "engine_barrel_front_7",
+         "label": "Engine barrel front 7"
+        },
+        {
+         "part": "engine_barrel_back_7",
+         "label": "Engine barrel back 7"
+        },
+        {
+         "part": "engine_barrel_front_8",
+         "label": "Engine barrel front 8"
+        },
+        {
+         "part": "engine_barrel_back_8",
+         "label": "Engine barrel back 8"
+        },
+        {
+         "part": "engine_barrel_front_9",
+         "label": "Engine barrel front 9"
+        },
+        {
+         "part": "engine_barrel_back_9",
+         "label": "Engine barrel back 9"
+        }
+       ]
+      },
+      {
+       "label": "Heads",
+       "children": [
+        {
+         "part": "engine_head_front_1",
+         "label": "Engine head front 1"
+        },
+        {
+         "part": "engine_head_back_1",
+         "label": "Engine head back 1"
+        },
+        {
+         "part": "engine_head_front_2",
+         "label": "Engine head front 2"
+        },
+        {
+         "part": "engine_head_back_2",
+         "label": "Engine head back 2"
+        },
+        {
+         "part": "engine_head_front_3",
+         "label": "Engine head front 3"
+        },
+        {
+         "part": "engine_head_back_3",
+         "label": "Engine head back 3"
+        },
+        {
+         "part": "engine_head_front_4",
+         "label": "Engine head front 4"
+        },
+        {
+         "part": "engine_head_back_4",
+         "label": "Engine head back 4"
+        },
+        {
+         "part": "engine_head_front_5",
+         "label": "Engine head front 5"
+        },
+        {
+         "part": "engine_head_back_5",
+         "label": "Engine head back 5"
+        },
+        {
+         "part": "engine_head_front_6",
+         "label": "Engine head front 6"
+        },
+        {
+         "part": "engine_head_back_6",
+         "label": "Engine head back 6"
+        },
+        {
+         "part": "engine_head_front_7",
+         "label": "Engine head front 7"
+        },
+        {
+         "part": "engine_head_back_7",
+         "label": "Engine head back 7"
+        },
+        {
+         "part": "engine_head_front_8",
+         "label": "Engine head front 8"
+        },
+        {
+         "part": "engine_head_back_8",
+         "label": "Engine head back 8"
+        },
+        {
+         "part": "engine_head_front_9",
+         "label": "Engine head front 9"
+        },
+        {
+         "part": "engine_head_back_9",
+         "label": "Engine head back 9"
+        }
+       ]
+      },
+      {
+       "label": "Rocker covers",
+       "children": [
+        {
+         "part": "engine_rocker_cover_1_left",
+         "label": "Engine rocker cover 1 left"
+        },
+        {
+         "part": "engine_rocker_cover_1_right",
+         "label": "Engine rocker cover 1 right"
+        },
+        {
+         "part": "engine_rocker_cover_2_left",
+         "label": "Engine rocker cover 2 left"
+        },
+        {
+         "part": "engine_rocker_cover_2_right",
+         "label": "Engine rocker cover 2 right"
+        },
+        {
+         "part": "engine_rocker_cover_3_left",
+         "label": "Engine rocker cover 3 left"
+        },
+        {
+         "part": "engine_rocker_cover_3_right",
+         "label": "Engine rocker cover 3 right"
+        },
+        {
+         "part": "engine_rocker_cover_4_left",
+         "label": "Engine rocker cover 4 left"
+        },
+        {
+         "part": "engine_rocker_cover_4_right",
+         "label": "Engine rocker cover 4 right"
+        },
+        {
+         "part": "engine_rocker_cover_5_left",
+         "label": "Engine rocker cover 5 left"
+        },
+        {
+         "part": "engine_rocker_cover_5_right",
+         "label": "Engine rocker cover 5 right"
+        },
+        {
+         "part": "engine_rocker_cover_6_left",
+         "label": "Engine rocker cover 6 left"
+        },
+        {
+         "part": "engine_rocker_cover_6_right",
+         "label": "Engine rocker cover 6 right"
+        },
+        {
+         "part": "engine_rocker_cover_7_left",
+         "label": "Engine rocker cover 7 left"
+        },
+        {
+         "part": "engine_rocker_cover_7_right",
+         "label": "Engine rocker cover 7 right"
+        },
+        {
+         "part": "engine_rocker_cover_8_left",
+         "label": "Engine rocker cover 8 left"
+        },
+        {
+         "part": "engine_rocker_cover_8_right",
+         "label": "Engine rocker cover 8 right"
+        },
+        {
+         "part": "engine_rocker_cover_9_left",
+         "label": "Engine rocker cover 9 left"
+        },
+        {
+         "part": "engine_rocker_cover_9_right",
+         "label": "Engine rocker cover 9 right"
+        }
+       ]
+      },
+      {
+       "label": "Pushrods",
+       "children": [
+        {
+         "part": "engine_pushrod_pair_1",
+         "label": "Engine pushrod pair 1"
+        },
+        {
+         "part": "engine_pushrod_pair_2",
+         "label": "Engine pushrod pair 2"
+        },
+        {
+         "part": "engine_pushrod_pair_3",
+         "label": "Engine pushrod pair 3"
+        },
+        {
+         "part": "engine_pushrod_pair_4",
+         "label": "Engine pushrod pair 4"
+        },
+        {
+         "part": "engine_pushrod_pair_5",
+         "label": "Engine pushrod pair 5"
+        },
+        {
+         "part": "engine_pushrod_pair_6",
+         "label": "Engine pushrod pair 6"
+        },
+        {
+         "part": "engine_pushrod_pair_7",
+         "label": "Engine pushrod pair 7"
+        },
+        {
+         "part": "engine_pushrod_pair_8",
+         "label": "Engine pushrod pair 8"
+        },
+        {
+         "part": "engine_pushrod_pair_9",
+         "label": "Engine pushrod pair 9"
+        }
+       ]
+      },
+      {
+       "label": "Exhaust",
+       "children": [
+        {
+         "part": "engine_exhaust",
+         "label": "Engine exhaust"
+        },
+        {
+         "part": "engine_exhaust_outlet",
+         "label": "Engine exhaust outlet"
+        }
+       ]
+      },
+      {
+       "label": "Ignition",
+       "children": [
+        {
+         "part": "engine_plug_elbow_1",
+         "label": "Engine plug elbow 1"
+        },
+        {
+         "part": "engine_plug_elbow_2",
+         "label": "Engine plug elbow 2"
+        },
+        {
+         "part": "engine_plug_elbow_3",
+         "label": "Engine plug elbow 3"
+        },
+        {
+         "part": "engine_plug_elbow_4",
+         "label": "Engine plug elbow 4"
+        },
+        {
+         "part": "engine_plug_elbow_5",
+         "label": "Engine plug elbow 5"
+        },
+        {
+         "part": "engine_plug_elbow_6",
+         "label": "Engine plug elbow 6"
+        },
+        {
+         "part": "engine_plug_elbow_7",
+         "label": "Engine plug elbow 7"
+        },
+        {
+         "part": "engine_plug_elbow_8",
+         "label": "Engine plug elbow 8"
+        },
+        {
+         "part": "engine_plug_elbow_9",
+         "label": "Engine plug elbow 9"
+        },
+        {
+         "part": "engine_ignition",
+         "label": "Engine ignition"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Parts",
+     "children": [
+      {
+       "part": "fuselage_5_nut_block_right_1",
+       "label": "Fuselage 5 nut block right 1"
+      },
+      {
+       "part": "fuselage_5_nut_block_right_2",
+       "label": "Fuselage 5 nut block right 2"
+      },
+      {
+       "part": "fuselage_5_nut_block_right_3",
+       "label": "Fuselage 5 nut block right 3"
+      },
+      {
+       "part": "fuselage_5_nut_block_left_1",
+       "label": "Fuselage 5 nut block left 1"
+      },
+      {
+       "part": "fuselage_5_nut_block_left_2",
+       "label": "Fuselage 5 nut block left 2"
+      },
+      {
+       "part": "fuselage_5_nut_block_left_3",
+       "label": "Fuselage 5 nut block left 3"
+      },
+      {
+       "part": "canopy_hatch",
+       "label": "Canopy hatch"
+      },
+      {
+       "part": "canopy_glass",
+       "label": "Canopy glass"
+      },
+      {
+       "part": "canopy_tongue",
+       "label": "Canopy tongue"
+      },
+      {
+       "part": "flying_wire_eye_pad_left",
+       "label": "Flying wire eye pad left"
+      },
+      {
+       "part": "flying_wire_pant_guide_left",
+       "label": "Flying wire pant guide left"
+      },
+      {
+       "part": "flying_wire_eye_pad_right",
+       "label": "Flying wire eye pad right"
+      },
+      {
+       "part": "flying_wire_pant_guide_right",
+       "label": "Flying wire pant guide right"
+      },
+      {
+       "part": "flying_wire_belly_support",
+       "label": "Flying wire belly support"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wing",
+   "label": "Wing",
+   "children": [
+    {
+     "label": "Panels",
+     "children": [
+      {
+       "label": "Wing 1",
+       "children": [
+        {
+         "part": "wing_1_left",
+         "label": "Wing 1 left"
+        },
+        {
+         "part": "wing_1_right",
+         "label": "Wing 1 right"
+        }
+       ]
+      },
+      {
+       "label": "Wing 2",
+       "children": [
+        {
+         "part": "wing_2_left",
+         "label": "Wing 2 left"
+        },
+        {
+         "part": "wing_2_right",
+         "label": "Wing 2 right"
+        }
+       ]
+      },
+      {
+       "label": "Wing 3",
+       "children": [
+        {
+         "part": "wing_3_left",
+         "label": "Wing 3 left"
+        },
+        {
+         "part": "wing_3_right",
+         "label": "Wing 3 right"
+        }
+       ]
+      },
+      {
+       "label": "Wing tip",
+       "children": [
+        {
+         "part": "wing_tip_left",
+         "label": "Wing tip left"
+        },
+        {
+         "part": "wing_tip_right",
+         "label": "Wing tip right"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Ailerons",
+     "children": [
+      {
+       "label": "Panels",
+       "children": [
+        {
+         "label": "Aileron",
+         "children": [
+          {
+           "part": "aileron_hinge_1_left",
+           "label": "Aileron hinge 1 left"
+          },
+          {
+           "part": "aileron_hinge_1_right",
+           "label": "Aileron hinge 1 right"
+          },
+          {
+           "part": "aileron_hinge_2_left",
+           "label": "Aileron hinge 2 left"
+          },
+          {
+           "part": "aileron_hinge_2_right",
+           "label": "Aileron hinge 2 right"
+          },
+          {
+           "part": "aileron_hinge_3_left",
+           "label": "Aileron hinge 3 left"
+          },
+          {
+           "part": "aileron_hinge_3_right",
+           "label": "Aileron hinge 3 right"
+          },
+          {
+           "part": "aileron_1_left",
+           "label": "Aileron 1 left"
+          },
+          {
+           "part": "aileron_1_right",
+           "label": "Aileron 1 right"
+          },
+          {
+           "part": "aileron_2_left",
+           "label": "Aileron 2 left"
+          },
+          {
+           "part": "aileron_2_right",
+           "label": "Aileron 2 right"
+          },
+          {
+           "part": "aileron_3_left",
+           "label": "Aileron 3 left"
+          },
+          {
+           "part": "aileron_3_right",
+           "label": "Aileron 3 right"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Tabs",
+     "children": [
+      {
+       "label": "Tab 1",
+       "children": [
+        {
+         "part": "wing_tab_insert_1_left",
+         "label": "Wing tab insert 1 left"
+        },
+        {
+         "part": "wing_tab_insert_1_right",
+         "label": "Wing tab insert 1 right"
+        }
+       ]
+      },
+      {
+       "label": "Tab 2",
+       "children": [
+        {
+         "part": "wing_tab_insert_2_left",
+         "label": "Wing tab insert 2 left"
+        },
+        {
+         "part": "wing_tab_insert_2_right",
+         "label": "Wing tab insert 2 right"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Root extensions",
+     "children": [
+      {
+       "part": "wing_root_extension_right",
+       "label": "Wing root extension right"
+      },
+      {
+       "part": "wing_root_extension_left",
+       "label": "Wing root extension left"
+      }
+     ]
+    },
+    {
+     "label": "Parts",
+     "children": [
+      {
+       "part": "aileron_servo_tray_left",
+       "label": "Aileron servo tray left"
+      },
+      {
+       "part": "aileron_servo_tray_right",
+       "label": "Aileron servo tray right"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tail",
+   "label": "Tail",
+   "children": [
+    {
+     "label": "Horizontal stabilizer",
+     "children": [
+      {
+       "label": "Panels",
+       "children": [
+        {
+         "part": "horizontal_stab_right",
+         "label": "Horizontal stab right"
+        },
+        {
+         "part": "horizontal_stab_left",
+         "label": "Horizontal stab left"
+        }
+       ]
+      },
+      {
+       "label": "Parts",
+       "children": [
+        {
+         "part": "stab_tab_1_right",
+         "label": "Stab tab 1 right"
+        },
+        {
+         "part": "stab_tab_1_left",
+         "label": "Stab tab 1 left"
+        },
+        {
+         "part": "stab_tab_2_right",
+         "label": "Stab tab 2 right"
+        },
+        {
+         "part": "stab_tab_2_left",
+         "label": "Stab tab 2 left"
+        },
+        {
+         "part": "elevator_horn",
+         "label": "Elevator horn"
+        },
+        {
+         "part": "elevator_key_right",
+         "label": "Elevator key right"
+        },
+        {
+         "part": "elevator_key_left",
+         "label": "Elevator key left"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Elevator",
+     "children": [
+      {
+       "label": "Panels",
+       "children": [
+        {
+         "label": "Elevator",
+         "children": [
+          {
+           "part": "elevator_inner_right",
+           "label": "Elevator inner right"
+          },
+          {
+           "part": "elevator_outer_right",
+           "label": "Elevator outer right"
+          },
+          {
+           "part": "elevator_inner_left",
+           "label": "Elevator inner left"
+          },
+          {
+           "part": "elevator_outer_left",
+           "label": "Elevator outer left"
+          },
+          {
+           "part": "elevator_hinge_1_left",
+           "label": "Elevator hinge 1 left"
+          },
+          {
+           "part": "elevator_hinge_1_right",
+           "label": "Elevator hinge 1 right"
+          },
+          {
+           "part": "elevator_hinge_2_left",
+           "label": "Elevator hinge 2 left"
+          },
+          {
+           "part": "elevator_hinge_2_right",
+           "label": "Elevator hinge 2 right"
+          },
+          {
+           "part": "elevator_hinge_3_left",
+           "label": "Elevator hinge 3 left"
+          },
+          {
+           "part": "elevator_hinge_3_right",
+           "label": "Elevator hinge 3 right"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Rudder",
+     "children": [
+      {
+       "label": "Panels",
+       "children": [
+        {
+         "label": "Rudder",
+         "children": [
+          {
+           "part": "rudder_upper_with_horn",
+           "label": "Rudder upper with horn"
+          },
+          {
+           "part": "rudder_lower_with_horn",
+           "label": "Rudder lower with horn"
+          },
+          {
+           "part": "rudder_hinge_1",
+           "label": "Rudder hinge 1"
+          },
+          {
+           "part": "rudder_hinge_2",
+           "label": "Rudder hinge 2"
+          },
+          {
+           "part": "rudder_hinge_3",
+           "label": "Rudder hinge 3"
+          },
+          {
+           "part": "rudder_hinge_4",
+           "label": "Rudder hinge 4"
+          },
+          {
+           "part": "rudder_hinge_5",
+           "label": "Rudder hinge 5"
+          },
+          {
+           "part": "tail_wheel_fairing",
+           "label": "Tail wheel fairing"
+          },
+          {
+           "part": "tail_wheel_hub",
+           "label": "Tail wheel hub"
+          },
+          {
+           "part": "tail_wheel_tire",
+           "label": "Tail wheel tire"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "landing_gear",
+   "label": "Landing gear",
+   "children": [
+    {
+     "label": "Legs",
+     "children": [
+      {
+       "part": "gear_leg_inner_right",
+       "label": "Gear leg inner right"
+      },
+      {
+       "part": "gear_leg_outer_right",
+       "label": "Gear leg outer right"
+      },
+      {
+       "part": "gear_leg_sleeve_right",
+       "label": "Gear leg sleeve right"
+      },
+      {
+       "part": "gear_leg_inner_left",
+       "label": "Gear leg inner left"
+      },
+      {
+       "part": "gear_leg_outer_left",
+       "label": "Gear leg outer left"
+      },
+      {
+       "part": "gear_leg_sleeve_left",
+       "label": "Gear leg sleeve left"
+      }
+     ]
+    },
+    {
+     "label": "Pants",
+     "children": [
+      {
+       "part": "gear_pant_nose_right",
+       "label": "Gear pant nose right"
+      },
+      {
+       "part": "gear_pant_tail_right",
+       "label": "Gear pant tail right"
+      },
+      {
+       "part": "gear_pant_pin_1_right",
+       "label": "Gear pant pin 1 right"
+      },
+      {
+       "part": "gear_pant_pin_2_right",
+       "label": "Gear pant pin 2 right"
+      },
+      {
+       "part": "gear_pant_pin_3_right",
+       "label": "Gear pant pin 3 right"
+      },
+      {
+       "part": "gear_pant_pin_4_right",
+       "label": "Gear pant pin 4 right"
+      },
+      {
+       "part": "gear_pant_nose_left",
+       "label": "Gear pant nose left"
+      },
+      {
+       "part": "gear_pant_tail_left",
+       "label": "Gear pant tail left"
+      },
+      {
+       "part": "gear_pant_pin_1_left",
+       "label": "Gear pant pin 1 left"
+      },
+      {
+       "part": "gear_pant_pin_2_left",
+       "label": "Gear pant pin 2 left"
+      },
+      {
+       "part": "gear_pant_pin_3_left",
+       "label": "Gear pant pin 3 left"
+      },
+      {
+       "part": "gear_pant_pin_4_left",
+       "label": "Gear pant pin 4 left"
+      }
+     ]
+    },
+    {
+     "label": "Wheels",
+     "children": [
+      {
+       "part": "gear_wheel_hub_right",
+       "label": "Gear wheel hub right"
+      },
+      {
+       "part": "gear_tire_inner_right",
+       "label": "Gear tire inner right"
+      },
+      {
+       "part": "gear_tire_outer_right",
+       "label": "Gear tire outer right"
+      },
+      {
+       "part": "gear_wheel_hub_left",
+       "label": "Gear wheel hub left"
+      },
+      {
+       "part": "gear_tire_inner_left",
+       "label": "Gear tire inner left"
+      },
+      {
+       "part": "gear_tire_outer_left",
+       "label": "Gear tire outer left"
+      }
+     ]
+    },
+    {
+     "label": "Slider and bumper",
+     "children": [
+      {
+       "part": "gear_slider_right",
+       "label": "Gear slider right"
+      },
+      {
+       "part": "gear_bumper",
+       "label": "Gear bumper"
+      },
+      {
+       "part": "gear_slider_left",
+       "label": "Gear slider left"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hardware",
+   "label": "Hardware",
+   "children": [
+    {
+     "label": "Electronics",
+     "children": [
+      {
+       "label": "Servomy SDS017",
+       "children": [
+        {
+         "part": "servo_rudder",
+         "label": "Servo rudder",
+         "children": [
+          {
+           "part": "rudder_servo_lead",
+           "label": "Rudder servo lead",
+           "children": [
+            {
+             "part": "rudder_plug_servo",
+             "label": "Rudder plug servo"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "part": "servo_elevator",
+         "label": "Servo elevator",
+         "children": [
+          {
+           "part": "elevator_servo_lead",
+           "label": "Elevator servo lead",
+           "children": [
+            {
+             "part": "elevator_plug_servo",
+             "label": "Elevator plug servo"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "part": "servo_aileron_left",
+         "label": "Servo aileron left",
+         "children": [
+          {
+           "part": "aileron_servo_lead_left",
+           "label": "Aileron servo lead left",
+           "children": [
+            {
+             "part": "aileron_plug_servo_left",
+             "label": "Aileron plug servo left"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "part": "servo_aileron_right",
+         "label": "Servo aileron right",
+         "children": [
+          {
+           "part": "aileron_servo_lead_right",
+           "label": "Aileron servo lead right",
+           "children": [
+            {
+             "part": "aileron_plug_servo_right",
+             "label": "Aileron plug servo right"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "part": "receiver",
+       "label": "Spektrum AR637T"
+      },
+      {
+       "part": "motor",
+       "label": "SunnySky X4125 V3 420KV",
+       "children": [
+        {
+         "part": "prop",
+         "label": "SunnySky Eolo 15x10"
+        },
+        {
+         "part": "prop_washer",
+         "label": "X4125 prop washer"
+        },
+        {
+         "part": "prop_nut",
+         "label": "X4125 bullet nut"
+        }
+       ]
+      },
+      {
+       "part": "esc",
+       "label": "Spektrum Avian 100A Smart ESC (SPMXAE1100)"
+      },
+      {
+       "part": "battery",
+       "label": "Spektrum Smart G2 6S 5000mAh 50C IC5 (SPMX56S50)"
+      }
+     ]
+    },
+    {
+     "label": "Carbon tubes",
+     "children": [
+      {
+       "part": "spar_front",
+       "label": "Spar front"
+      },
+      {
+       "part": "spar_rear",
+       "label": "Spar rear"
+      },
+      {
+       "part": "stab_tube",
+       "label": "Stab tube"
+      },
+      {
+       "part": "pushrod_elevator_tube",
+       "label": "Pushrod elevator tube"
+      },
+      {
+       "part": "pushrod_rudder_tube",
+       "label": "Pushrod rudder tube"
+      },
+      {
+       "part": "tail_pin_bottom",
+       "label": "Tail pin bottom"
+      },
+      {
+       "part": "tail_pin_top",
+       "label": "Tail pin top"
+      },
+      {
+       "part": "tail_wheel_axle",
+       "label": "Tail wheel axle"
+      },
+      {
+       "part": "tail_wheel_pin_front",
+       "label": "Tail wheel pin front"
+      },
+      {
+       "part": "tail_wheel_pin_rear",
+       "label": "Tail wheel pin rear"
+      },
+      {
+       "part": "joiner_left",
+       "label": "Joiner left"
+      },
+      {
+       "part": "joiner_right",
+       "label": "Joiner right"
+      }
+     ]
+    },
+    {
+     "label": "Filament leads",
+     "children": [
+      {
+       "part": "engine_ignition_lead_1",
+       "label": "Engine ignition lead 1"
+      },
+      {
+       "part": "engine_ignition_lead_2",
+       "label": "Engine ignition lead 2"
+      },
+      {
+       "part": "engine_ignition_lead_3",
+       "label": "Engine ignition lead 3"
+      },
+      {
+       "part": "engine_ignition_lead_4",
+       "label": "Engine ignition lead 4"
+      },
+      {
+       "part": "engine_ignition_lead_5",
+       "label": "Engine ignition lead 5"
+      },
+      {
+       "part": "engine_ignition_lead_6",
+       "label": "Engine ignition lead 6"
+      },
+      {
+       "part": "engine_ignition_lead_7",
+       "label": "Engine ignition lead 7"
+      },
+      {
+       "part": "engine_ignition_lead_8",
+       "label": "Engine ignition lead 8"
+      },
+      {
+       "part": "engine_ignition_lead_9",
+       "label": "Engine ignition lead 9"
+      }
+     ]
+    },
+    {
+     "label": "Wire",
+     "children": [
+      {
+       "part": "flying_wire_left",
+       "label": "Flying wire left"
+      },
+      {
+       "part": "flying_wire_right",
+       "label": "Flying wire right"
+      },
+      {
+       "part": "flying_wire_belly",
+       "label": "Flying wire belly"
+      },
+      {
+       "part": "pushrod_elevator_wire",
+       "label": "Pushrod elevator wire"
+      },
+      {
+       "part": "pushrod_rudder_wire",
+       "label": "Pushrod rudder wire"
+      },
+      {
+       "part": "aileron_extension_left",
+       "label": "Aileron extension left",
+       "children": [
+        {
+         "part": "aileron_plug_extension_servo_end_left",
+         "label": "Aileron plug extension servo end left"
+        },
+        {
+         "part": "aileron_plug_extension_rx_end_left",
+         "label": "Aileron plug extension rx end left"
+        }
+       ]
+      },
+      {
+       "part": "pushrod_aileron_wire_left",
+       "label": "Pushrod aileron wire left"
+      },
+      {
+       "part": "aileron_extension_right",
+       "label": "Aileron extension right",
+       "children": [
+        {
+         "part": "aileron_plug_extension_servo_end_right",
+         "label": "Aileron plug extension servo end right"
+        },
+        {
+         "part": "aileron_plug_extension_rx_end_right",
+         "label": "Aileron plug extension rx end right"
+        }
+       ]
+      },
+      {
+       "part": "pushrod_aileron_wire_right",
+       "label": "Pushrod aileron wire right"
+      }
+     ]
+    },
+    {
+     "label": "Fasteners",
+     "children": [
+      {
+       "label": "M3 x 15 nylon pan head machine screw (white)",
+       "children": [
+        {
+         "part": "tail_screw_right_1",
+         "label": "Tail screw right 1"
+        },
+        {
+         "part": "tail_screw_left_1",
+         "label": "Tail screw left 1"
+        },
+        {
+         "part": "tail_screw_right_2",
+         "label": "Tail screw right 2"
+        },
+        {
+         "part": "tail_screw_left_2",
+         "label": "Tail screw left 2"
+        },
+        {
+         "part": "tail_screw_right_3",
+         "label": "Tail screw right 3"
+        },
+        {
+         "part": "tail_screw_left_3",
+         "label": "Tail screw left 3"
+        }
+       ]
+      },
+      {
+       "label": "M3 nylon hex nut (white)",
+       "children": [
+        {
+         "part": "tail_nut_right_1",
+         "label": "Tail nut right 1"
+        },
+        {
+         "part": "tail_nut_left_1",
+         "label": "Tail nut left 1"
+        },
+        {
+         "part": "tail_nut_right_2",
+         "label": "Tail nut right 2"
+        },
+        {
+         "part": "tail_nut_left_2",
+         "label": "Tail nut left 2"
+        },
+        {
+         "part": "tail_nut_right_3",
+         "label": "Tail nut right 3"
+        },
+        {
+         "part": "tail_nut_left_3",
+         "label": "Tail nut left 3"
+        }
+       ]
+      },
+      {
+       "label": "M2.5 x 10 nylon flat head machine screw (white)",
+       "children": [
+        {
+         "part": "stab_tab_screw_1_right",
+         "label": "Stab tab screw 1 right"
+        },
+        {
+         "part": "stab_tab_screw_1_left",
+         "label": "Stab tab screw 1 left"
+        },
+        {
+         "part": "stab_tab_screw_2_right",
+         "label": "Stab tab screw 2 right"
+        },
+        {
+         "part": "stab_tab_screw_2_left",
+         "label": "Stab tab screw 2 left"
+        }
+       ]
+      },
+      {
+       "label": "M2.5 nylon hex nut (white)",
+       "children": [
+        {
+         "part": "stab_tab_nut_1_right",
+         "label": "Stab tab nut 1 right"
+        },
+        {
+         "part": "stab_tab_nut_1_left",
+         "label": "Stab tab nut 1 left"
+        },
+        {
+         "part": "stab_tab_nut_2_right",
+         "label": "Stab tab nut 2 right"
+        },
+        {
+         "part": "stab_tab_nut_2_left",
+         "label": "Stab tab nut 2 left"
+        }
+       ]
+      },
+      {
+       "label": "M3 x 12 countersunk (flat head) screw",
+       "children": [
+        {
+         "part": "cowl_screw_1",
+         "label": "Cowl screw 1"
+        },
+        {
+         "part": "cowl_screw_2",
+         "label": "Cowl screw 2"
+        },
+        {
+         "part": "cowl_screw_3",
+         "label": "Cowl screw 3"
+        },
+        {
+         "part": "cowl_screw_4",
+         "label": "Cowl screw 4"
+        },
+        {
+         "part": "cowl_screw_5",
+         "label": "Cowl screw 5"
+        },
+        {
+         "part": "cowl_screw_6",
+         "label": "Cowl screw 6"
+        },
+        {
+         "part": "frame_rail_screw_right_upper",
+         "label": "Frame rail screw right upper"
+        },
+        {
+         "part": "frame_rail_screw_right_middle",
+         "label": "Frame rail screw right middle"
+        },
+        {
+         "part": "frame_rail_screw_right_lower",
+         "label": "Frame rail screw right lower"
+        },
+        {
+         "part": "frame_rail_screw_left_upper",
+         "label": "Frame rail screw left upper"
+        },
+        {
+         "part": "frame_rail_screw_left_middle",
+         "label": "Frame rail screw left middle"
+        },
+        {
+         "part": "frame_rail_screw_left_lower",
+         "label": "Frame rail screw left lower"
+        },
+        {
+         "part": "frame_thrust_bolt_1",
+         "label": "Frame thrust bolt 1"
+        },
+        {
+         "part": "frame_thrust_bolt_2",
+         "label": "Frame thrust bolt 2"
+        },
+        {
+         "part": "frame_thrust_bolt_3",
+         "label": "Frame thrust bolt 3"
+        },
+        {
+         "part": "frame_thrust_bolt_4",
+         "label": "Frame thrust bolt 4"
+        }
+       ]
+      },
+      {
+       "label": "M3 hex nut",
+       "children": [
+        {
+         "part": "cowl_nut_1",
+         "label": "Cowl nut 1"
+        },
+        {
+         "part": "cowl_nut_2",
+         "label": "Cowl nut 2"
+        },
+        {
+         "part": "cowl_nut_3",
+         "label": "Cowl nut 3"
+        },
+        {
+         "part": "cowl_nut_4",
+         "label": "Cowl nut 4"
+        },
+        {
+         "part": "cowl_nut_5",
+         "label": "Cowl nut 5"
+        },
+        {
+         "part": "cowl_nut_6",
+         "label": "Cowl nut 6"
+        },
+        {
+         "part": "gear_top_nut_left_1",
+         "label": "Gear top nut left 1"
+        },
+        {
+         "part": "gear_top_nut_left_2",
+         "label": "Gear top nut left 2"
+        },
+        {
+         "part": "gear_half_nut_left_1",
+         "label": "Gear half nut left 1"
+        },
+        {
+         "part": "gear_half_nut_left_2",
+         "label": "Gear half nut left 2"
+        },
+        {
+         "part": "gear_half_nut_left_3",
+         "label": "Gear half nut left 3"
+        },
+        {
+         "part": "gear_top_nut_left_3",
+         "label": "Gear top nut left 3"
+        },
+        {
+         "part": "gear_top_nut_right_1",
+         "label": "Gear top nut right 1"
+        },
+        {
+         "part": "gear_top_nut_right_2",
+         "label": "Gear top nut right 2"
+        },
+        {
+         "part": "gear_half_nut_right_1",
+         "label": "Gear half nut right 1"
+        },
+        {
+         "part": "gear_half_nut_right_2",
+         "label": "Gear half nut right 2"
+        },
+        {
+         "part": "gear_half_nut_right_3",
+         "label": "Gear half nut right 3"
+        },
+        {
+         "part": "gear_top_nut_right_3",
+         "label": "Gear top nut right 3"
+        },
+        {
+         "part": "gear_fork_nut_right",
+         "label": "Gear fork nut right"
+        },
+        {
+         "part": "gear_fork_nut_left",
+         "label": "Gear fork nut left"
+        },
+        {
+         "part": "frame_rail_nut_right_upper",
+         "label": "Frame rail nut right upper"
+        },
+        {
+         "part": "frame_rail_nut_right_middle",
+         "label": "Frame rail nut right middle"
+        },
+        {
+         "part": "frame_rail_nut_right_lower",
+         "label": "Frame rail nut right lower"
+        },
+        {
+         "part": "frame_rail_nut_left_upper",
+         "label": "Frame rail nut left upper"
+        },
+        {
+         "part": "frame_rail_nut_left_middle",
+         "label": "Frame rail nut left middle"
+        },
+        {
+         "part": "frame_rail_nut_left_lower",
+         "label": "Frame rail nut left lower"
+        },
+        {
+         "part": "frame_thrust_nut_1",
+         "label": "Frame thrust nut 1"
+        },
+        {
+         "part": "frame_thrust_nut_2",
+         "label": "Frame thrust nut 2"
+        },
+        {
+         "part": "frame_thrust_nut_3",
+         "label": "Frame thrust nut 3"
+        },
+        {
+         "part": "frame_thrust_nut_4",
+         "label": "Frame thrust nut 4"
+        },
+        {
+         "part": "wing_tab_nut_left_1",
+         "label": "Wing tab nut left 1"
+        },
+        {
+         "part": "wing_tab_nut_left_2",
+         "label": "Wing tab nut left 2"
+        },
+        {
+         "part": "wing_tab_nut_right_1",
+         "label": "Wing tab nut right 1"
+        },
+        {
+         "part": "wing_tab_nut_right_2",
+         "label": "Wing tab nut right 2"
+        }
+       ]
+      },
+      {
+       "label": "M3 x 30 countersunk (flat head) screw",
+       "children": [
+        {
+         "part": "gear_top_screw_left_1",
+         "label": "Gear top screw left 1"
+        },
+        {
+         "part": "gear_top_screw_left_2",
+         "label": "Gear top screw left 2"
+        },
+        {
+         "part": "gear_top_screw_left_3",
+         "label": "Gear top screw left 3"
+        },
+        {
+         "part": "gear_top_screw_right_1",
+         "label": "Gear top screw right 1"
+        },
+        {
+         "part": "gear_top_screw_right_2",
+         "label": "Gear top screw right 2"
+        },
+        {
+         "part": "gear_top_screw_right_3",
+         "label": "Gear top screw right 3"
+        }
+       ]
+      },
+      {
+       "label": "M2 x 12 countersunk self-tapping screw",
+       "children": [
+        {
+         "part": "gear_pant_screw_left",
+         "label": "Gear pant screw left"
+        },
+        {
+         "part": "gear_pant_screw_left_2",
+         "label": "Gear pant screw left 2"
+        },
+        {
+         "part": "gear_pant_screw_left_3",
+         "label": "Gear pant screw left 3"
+        },
+        {
+         "part": "gear_pant_screw_right",
+         "label": "Gear pant screw right"
+        },
+        {
+         "part": "gear_pant_screw_right_2",
+         "label": "Gear pant screw right 2"
+        },
+        {
+         "part": "gear_pant_screw_right_3",
+         "label": "Gear pant screw right 3"
+        }
+       ]
+      },
+      {
+       "label": "M2 x 8 countersunk self-tapping screw",
+       "children": [
+        {
+         "part": "gear_sleeve_screw_left_1",
+         "label": "Gear sleeve screw left 1"
+        },
+        {
+         "part": "gear_sleeve_screw_left_2",
+         "label": "Gear sleeve screw left 2"
+        },
+        {
+         "part": "gear_sleeve_screw_right_1",
+         "label": "Gear sleeve screw right 1"
+        },
+        {
+         "part": "gear_sleeve_screw_right_2",
+         "label": "Gear sleeve screw right 2"
+        }
+       ]
+      },
+      {
+       "label": "M3 x 10 countersunk (flat head) screw",
+       "children": [
+        {
+         "part": "gear_half_screw_left_1",
+         "label": "Gear half screw left 1"
+        },
+        {
+         "part": "gear_half_screw_left_2",
+         "label": "Gear half screw left 2"
+        },
+        {
+         "part": "gear_half_screw_left_3",
+         "label": "Gear half screw left 3"
+        },
+        {
+         "part": "gear_half_screw_right_1",
+         "label": "Gear half screw right 1"
+        },
+        {
+         "part": "gear_half_screw_right_2",
+         "label": "Gear half screw right 2"
+        },
+        {
+         "part": "gear_half_screw_right_3",
+         "label": "Gear half screw right 3"
+        }
+       ]
+      },
+      {
+       "label": "M3 x 45 binding post (barrel)",
+       "children": [
+        {
+         "part": "gear_axle_post_left",
+         "label": "Gear axle post left"
+        },
+        {
+         "part": "gear_axle_post_right",
+         "label": "Gear axle post right"
+        }
+       ]
+      },
+      {
+       "label": "M3 x 6 binding post screw",
+       "children": [
+        {
+         "part": "gear_axle_post_screw_left",
+         "label": "Gear axle post screw left"
+        },
+        {
+         "part": "gear_axle_post_screw_right",
+         "label": "Gear axle post screw right"
+        }
+       ]
+      },
+      {
+       "label": "M3 x 12 socket head cap screw",
+       "children": [
+        {
+         "part": "gear_fork_screw_right",
+         "label": "Gear fork screw right"
+        },
+        {
+         "part": "gear_fork_screw_left",
+         "label": "Gear fork screw left"
+        }
+       ]
+      },
+      {
+       "label": "M2 x 8 pan head self-tapping screw",
+       "children": [
+        {
+         "part": "aileron_tray_screw_left_1",
+         "label": "Aileron tray screw left 1"
+        },
+        {
+         "part": "aileron_tray_screw_left_2",
+         "label": "Aileron tray screw left 2"
+        },
+        {
+         "part": "aileron_tray_screw_left_3",
+         "label": "Aileron tray screw left 3"
+        },
+        {
+         "part": "aileron_tray_screw_left_4",
+         "label": "Aileron tray screw left 4"
+        },
+        {
+         "part": "aileron_tray_screw_right_1",
+         "label": "Aileron tray screw right 1"
+        },
+        {
+         "part": "aileron_tray_screw_right_2",
+         "label": "Aileron tray screw right 2"
+        },
+        {
+         "part": "aileron_tray_screw_right_3",
+         "label": "Aileron tray screw right 3"
+        },
+        {
+         "part": "aileron_tray_screw_right_4",
+         "label": "Aileron tray screw right 4"
+        },
+        {
+         "part": "aileron_tray_screw_left_5",
+         "label": "Aileron tray screw left 5"
+        },
+        {
+         "part": "aileron_tray_screw_left_6",
+         "label": "Aileron tray screw left 6"
+        },
+        {
+         "part": "aileron_tray_screw_right_5",
+         "label": "Aileron tray screw right 5"
+        },
+        {
+         "part": "aileron_tray_screw_right_6",
+         "label": "Aileron tray screw right 6"
+        }
+       ]
+      },
+      {
+       "label": "M3 x 20 socket head cap screw",
+       "children": [
+        {
+         "part": "wing_tab_screw_left_1",
+         "label": "Wing tab screw left 1"
+        },
+        {
+         "part": "wing_tab_screw_left_2",
+         "label": "Wing tab screw left 2"
+        },
+        {
+         "part": "wing_tab_screw_right_1",
+         "label": "Wing tab screw right 1"
+        },
+        {
+         "part": "wing_tab_screw_right_2",
+         "label": "Wing tab screw right 2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Springs",
+     "children": [
+      {
+       "part": "hatch_latch_spring",
+       "label": "Compression spring 5 x 0.4 x 25"
+      },
+      {
+       "label": "Compression spring 8 x 1.2 x 25 (Qrity)",
+       "children": [
+        {
+         "part": "gear_spring_left",
+         "label": "Gear spring left"
+        },
+        {
+         "part": "gear_spring_right",
+         "label": "Gear spring right"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "parts": {
+  "fuselage_1": {
+   "label": "Fuselage 1",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "fuselage",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.0145,
+    -0.1682
+   ]
+  },
+  "fuselage_2": {
+   "label": "Fuselage 2",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "fuselage",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.00091,
+    -0.09072
+   ]
+  },
+  "fuselage_3": {
+   "label": "Fuselage 3",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "fuselage",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.01598,
+    0.00914
+   ]
+  },
+  "fuselage_4": {
+   "label": "Fuselage 4",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "fuselage",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.0216,
+    0.12609
+   ]
+  },
+  "fuselage_5": {
+   "label": "Fuselage 5",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "fuselage",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.05249,
+    0.20586
+   ]
+  },
+  "fuselage_6": {
+   "label": "Fuselage 6",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "fuselage",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.05854,
+    0.24932
+   ]
+  },
+  "fuselage_fin_tip": {
+   "label": "Fuselage fin tip",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "tail",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.16456,
+    0.23518
+   ]
+  },
+  "hatch_latch": {
+   "label": "Hatch latch",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "functional",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.10623,
+    -0.09266
+   ]
+  },
+  "hatch_pin_right": {
+   "label": "Hatch pin right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.04854,
+    0.08995,
+    -0.12345
+   ]
+  },
+  "hatch_pin_left": {
+   "label": "Hatch pin left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.04854,
+    0.08995,
+    -0.12345
+   ]
+  },
+  "hatch_front": {
+   "label": "Hatch front",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "hatch",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.09253,
+    -0.1509
+   ]
+  },
+  "hatch_rear": {
+   "label": "Hatch rear",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "hatch",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.09257,
+    -0.08687
+   ]
+  },
+  "frame_pod": {
+   "label": "Frame pod",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "durable",
+   "material": "sunlu_petg_cf",
+   "explode": [
+    0.0,
+    0.01725,
+    -0.24132
+   ]
+  },
+  "frame_thrust_plate": {
+   "label": "Frame thrust plate",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "durable",
+   "material": "sunlu_petg_cf",
+   "explode": [
+    0.0,
+    0.01732,
+    -0.25983
+   ]
+  },
+  "frame_rail_left": {
+   "label": "Frame rail left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "durable",
+   "material": "sunlu_petg_cf",
+   "explode": [
+    0.04551,
+    0.01781,
+    -0.13098
+   ]
+  },
+  "frame_rail_right": {
+   "label": "Frame rail right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "durable",
+   "material": "sunlu_petg_cf",
+   "explode": [
+    -0.04551,
+    0.01781,
+    -0.13098
+   ]
+  },
+  "frame_esc_floor": {
+   "label": "Frame esc floor",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "durable",
+   "material": "sunlu_petg_cf",
+   "explode": [
+    0.0,
+    -0.02717,
+    -0.17376
+   ]
+  },
+  "frame_deck": {
+   "label": "Frame deck",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "durable",
+   "material": "sunlu_petg_cf",
+   "explode": [
+    0.0,
+    0.00985,
+    -0.13091
+   ]
+  },
+  "frame_front_stop": {
+   "label": "Frame front stop",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "functional",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.01224,
+    -0.22211
+   ]
+  },
+  "frame_rear_stop": {
+   "label": "Frame rear stop",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "functional",
+   "material": "PLA",
+   "explode": [
+    0.00105,
+    0.01625,
+    -0.04347
+   ]
+  },
+  "frame_receiver_floor": {
+   "label": "Frame receiver floor",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "functional",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    -0.00559,
+    -0.07681
+   ]
+  },
+  "cowl": {
+   "label": "Cowl",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "cowl",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.01725,
+    -0.24002
+   ]
+  },
+  "engine_crankcase": {
+   "label": "Engine crankcase",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.0,
+    0.01636,
+    -0.25204
+   ]
+  },
+  "engine_nose_case": {
+   "label": "Engine nose case",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_metal_iron_gray_metallic",
+   "explode": [
+    0.0,
+    0.01788,
+    -0.27638
+   ]
+  },
+  "engine_barrel_front_1": {
+   "label": "Engine barrel front 1",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.0,
+    0.058,
+    -0.2574
+   ]
+  },
+  "engine_barrel_back_1": {
+   "label": "Engine barrel back 1",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.0,
+    0.058,
+    -0.24379
+   ]
+  },
+  "engine_barrel_front_2": {
+   "label": "Engine barrel front 2",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.02762,
+    0.04945,
+    -0.2574
+   ]
+  },
+  "engine_barrel_back_2": {
+   "label": "Engine barrel back 2",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.02762,
+    0.04945,
+    -0.24379
+   ]
+  },
+  "engine_barrel_front_3": {
+   "label": "Engine barrel front 3",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.04006,
+    0.02591,
+    -0.2574
+   ]
+  },
+  "engine_barrel_back_3": {
+   "label": "Engine barrel back 3",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.04006,
+    0.02591,
+    -0.24379
+   ]
+  },
+  "engine_barrel_front_4": {
+   "label": "Engine barrel front 4",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.03567,
+    -0.00459,
+    -0.2574
+   ]
+  },
+  "engine_barrel_back_4": {
+   "label": "Engine barrel back 4",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.03567,
+    -0.00459,
+    -0.24379
+   ]
+  },
+  "engine_barrel_front_5": {
+   "label": "Engine barrel front 5",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.01549,
+    -0.02091,
+    -0.2574
+   ]
+  },
+  "engine_barrel_back_5": {
+   "label": "Engine barrel back 5",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    0.01549,
+    -0.02091,
+    -0.24379
+   ]
+  },
+  "engine_barrel_front_6": {
+   "label": "Engine barrel front 6",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    -0.01549,
+    -0.02091,
+    -0.2574
+   ]
+  },
+  "engine_barrel_back_6": {
+   "label": "Engine barrel back 6",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    -0.01549,
+    -0.02091,
+    -0.24379
+   ]
+  },
+  "engine_barrel_front_7": {
+   "label": "Engine barrel front 7",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    -0.03567,
+    -0.00459,
+    -0.2574
+   ]
+  },
+  "engine_barrel_back_7": {
+   "label": "Engine barrel back 7",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    -0.03567,
+    -0.00459,
+    -0.24379
+   ]
+  },
+  "engine_barrel_front_8": {
+   "label": "Engine barrel front 8",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    -0.04006,
+    0.02591,
+    -0.2574
+   ]
+  },
+  "engine_barrel_back_8": {
+   "label": "Engine barrel back 8",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    -0.04006,
+    0.02591,
+    -0.24379
+   ]
+  },
+  "engine_barrel_front_9": {
+   "label": "Engine barrel front 9",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    -0.02762,
+    0.04945,
+    -0.2574
+   ]
+  },
+  "engine_barrel_back_9": {
+   "label": "Engine barrel back 9",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_black",
+   "explode": [
+    -0.02762,
+    0.04945,
+    -0.24379
+   ]
+  },
+  "engine_head_front_1": {
+   "label": "Engine head front 1",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.0,
+    0.07709,
+    -0.25926
+   ]
+  },
+  "engine_head_back_1": {
+   "label": "Engine head back 1",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.0,
+    0.07569,
+    -0.24241
+   ]
+  },
+  "engine_head_front_2": {
+   "label": "Engine head front 2",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.0361,
+    0.06075,
+    -0.25926
+   ]
+  },
+  "engine_head_back_2": {
+   "label": "Engine head back 2",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.036,
+    0.06034,
+    -0.24241
+   ]
+  },
+  "engine_head_front_3": {
+   "label": "Engine head front 3",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.05808,
+    0.02697,
+    -0.25926
+   ]
+  },
+  "engine_head_back_3": {
+   "label": "Engine head back 3",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.05641,
+    0.02697,
+    -0.24241
+   ]
+  },
+  "engine_head_front_4": {
+   "label": "Engine head front 4",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.04967,
+    -0.0106,
+    -0.25926
+   ]
+  },
+  "engine_head_back_4": {
+   "label": "Engine head back 4",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.04875,
+    -0.0106,
+    -0.24241
+   ]
+  },
+  "engine_head_front_5": {
+   "label": "Engine head front 5",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.01901,
+    -0.03731,
+    -0.25926
+   ]
+  },
+  "engine_head_back_5": {
+   "label": "Engine head back 5",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    0.01901,
+    -0.03596,
+    -0.24241
+   ]
+  },
+  "engine_head_front_6": {
+   "label": "Engine head front 6",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    -0.01901,
+    -0.03731,
+    -0.25926
+   ]
+  },
+  "engine_head_back_6": {
+   "label": "Engine head back 6",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    -0.01901,
+    -0.03596,
+    -0.24241
+   ]
+  },
+  "engine_head_front_7": {
+   "label": "Engine head front 7",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    -0.04967,
+    -0.0106,
+    -0.25926
+   ]
+  },
+  "engine_head_back_7": {
+   "label": "Engine head back 7",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    -0.04875,
+    -0.0106,
+    -0.24241
+   ]
+  },
+  "engine_head_front_8": {
+   "label": "Engine head front 8",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    -0.05808,
+    0.02697,
+    -0.25926
+   ]
+  },
+  "engine_head_back_8": {
+   "label": "Engine head back 8",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    -0.05641,
+    0.02697,
+    -0.24241
+   ]
+  },
+  "engine_head_front_9": {
+   "label": "Engine head front 9",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    -0.0361,
+    0.06075,
+    -0.25926
+   ]
+  },
+  "engine_head_back_9": {
+   "label": "Engine head back 9",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_head",
+   "material": "bambu_pla_basic_dark_gray",
+   "explode": [
+    -0.036,
+    0.06034,
+    -0.24241
+   ]
+  },
+  "engine_rocker_cover_1_left": {
+   "label": "Engine rocker cover 1 left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.01127,
+    0.08356,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_1_right": {
+   "label": "Engine rocker cover 1 right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.01127,
+    0.08356,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_2_left": {
+   "label": "Engine rocker cover 2 left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.05153,
+    0.06071,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_2_right": {
+   "label": "Engine rocker cover 2 right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.03385,
+    0.07573,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_3_left": {
+   "label": "Engine rocker cover 3 left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.06733,
+    0.0177,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_3_right": {
+   "label": "Engine rocker cover 3 right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.06313,
+    0.03989,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_4_left": {
+   "label": "Engine rocker cover 4 left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.05161,
+    -0.02577,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_4_right": {
+   "label": "Engine rocker cover 4 right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.06341,
+    -0.00597,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_5_left": {
+   "label": "Engine rocker cover 5 left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.01202,
+    -0.04906,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_5_right": {
+   "label": "Engine rocker cover 5 right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.03334,
+    -0.04094,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_6_left": {
+   "label": "Engine rocker cover 6 left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.03334,
+    -0.04094,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_6_right": {
+   "label": "Engine rocker cover 6 right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.01202,
+    -0.04906,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_7_left": {
+   "label": "Engine rocker cover 7 left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.06341,
+    -0.00597,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_7_right": {
+   "label": "Engine rocker cover 7 right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.05161,
+    -0.02577,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_8_left": {
+   "label": "Engine rocker cover 8 left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.06313,
+    0.03989,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_8_right": {
+   "label": "Engine rocker cover 8 right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.06733,
+    0.0177,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_9_left": {
+   "label": "Engine rocker cover 9 left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.03385,
+    0.07573,
+    -0.26097
+   ]
+  },
+  "engine_rocker_cover_9_right": {
+   "label": "Engine rocker cover 9 right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.05153,
+    0.06071,
+    -0.26097
+   ]
+  },
+  "engine_pushrod_pair_1": {
+   "label": "Engine pushrod pair 1",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.0,
+    0.06074,
+    -0.26588
+   ]
+  },
+  "engine_pushrod_pair_2": {
+   "label": "Engine pushrod pair 2",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.0293,
+    0.05171,
+    -0.26588
+   ]
+  },
+  "engine_pushrod_pair_3": {
+   "label": "Engine pushrod pair 3",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.04295,
+    0.02658,
+    -0.26588
+   ]
+  },
+  "engine_pushrod_pair_4": {
+   "label": "Engine pushrod pair 4",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.03844,
+    -0.006,
+    -0.26588
+   ]
+  },
+  "engine_pushrod_pair_5": {
+   "label": "Engine pushrod pair 5",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    0.01662,
+    -0.02401,
+    -0.26588
+   ]
+  },
+  "engine_pushrod_pair_6": {
+   "label": "Engine pushrod pair 6",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.01662,
+    -0.02401,
+    -0.26588
+   ]
+  },
+  "engine_pushrod_pair_7": {
+   "label": "Engine pushrod pair 7",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.03844,
+    -0.006,
+    -0.26588
+   ]
+  },
+  "engine_pushrod_pair_8": {
+   "label": "Engine pushrod pair 8",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.04295,
+    0.02658,
+    -0.26588
+   ]
+  },
+  "engine_pushrod_pair_9": {
+   "label": "Engine pushrod pair 9",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_silk_plus_silver",
+   "explode": [
+    -0.0293,
+    0.05171,
+    -0.26588
+   ]
+  },
+  "engine_exhaust": {
+   "label": "Engine exhaust",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_gray",
+   "explode": [
+    0.0,
+    0.01732,
+    -0.23316
+   ]
+  },
+  "engine_exhaust_outlet": {
+   "label": "Engine exhaust outlet",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_case",
+   "material": "bambu_pla_basic_gray",
+   "explode": [
+    -0.00193,
+    -0.05097,
+    -0.22949
+   ]
+  },
+  "engine_plug_elbow_1": {
+   "label": "Engine plug elbow 1",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_metal_iridium_gold_metallic",
+   "explode": [
+    0.00042,
+    0.07199,
+    -0.26595
+   ]
+  },
+  "engine_plug_elbow_2": {
+   "label": "Engine plug elbow 2",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_metal_iridium_gold_metallic",
+   "explode": [
+    0.03547,
+    0.05893,
+    -0.26595
+   ]
+  },
+  "engine_plug_elbow_3": {
+   "label": "Engine plug elbow 3",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_metal_iridium_gold_metallic",
+   "explode": [
+    0.05391,
+    0.02639,
+    -0.26595
+   ]
+  },
+  "engine_plug_elbow_4": {
+   "label": "Engine plug elbow 4",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_metal_iridium_gold_metallic",
+   "explode": [
+    0.04713,
+    -0.01038,
+    -0.26595
+   ]
+  },
+  "engine_plug_elbow_5": {
+   "label": "Engine plug elbow 5",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_metal_iridium_gold_metallic",
+   "explode": [
+    0.0183,
+    -0.0342,
+    -0.26595
+   ]
+  },
+  "engine_plug_elbow_6": {
+   "label": "Engine plug elbow 6",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_metal_iridium_gold_metallic",
+   "explode": [
+    -0.0191,
+    -0.03391,
+    -0.26595
+   ]
+  },
+  "engine_plug_elbow_7": {
+   "label": "Engine plug elbow 7",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_metal_iridium_gold_metallic",
+   "explode": [
+    -0.04756,
+    -0.00965,
+    -0.26595
+   ]
+  },
+  "engine_plug_elbow_8": {
+   "label": "Engine plug elbow 8",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_metal_iridium_gold_metallic",
+   "explode": [
+    -0.05377,
+    0.02723,
+    -0.26595
+   ]
+  },
+  "engine_plug_elbow_9": {
+   "label": "Engine plug elbow 9",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_metal_iridium_gold_metallic",
+   "explode": [
+    -0.03482,
+    0.05947,
+    -0.26595
+   ]
+  },
+  "engine_ignition": {
+   "label": "Engine ignition",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "engine_detail",
+   "material": "bambu_pla_basic_bronze",
+   "explode": [
+    -0.00035,
+    0.01808,
+    -0.26341
+   ]
+  },
+  "fuselage_5_nut_block_right_1": {
+   "label": "Fuselage 5 nut block right 1",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.01761,
+    -0.01085,
+    0.23282
+   ]
+  },
+  "fuselage_5_nut_block_right_2": {
+   "label": "Fuselage 5 nut block right 2",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.01428,
+    0.07015,
+    0.23282
+   ]
+  },
+  "fuselage_5_nut_block_right_3": {
+   "label": "Fuselage 5 nut block right 3",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.00899,
+    0.1037,
+    0.23282
+   ]
+  },
+  "fuselage_5_nut_block_left_1": {
+   "label": "Fuselage 5 nut block left 1",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.01761,
+    -0.01085,
+    0.23282
+   ]
+  },
+  "fuselage_5_nut_block_left_2": {
+   "label": "Fuselage 5 nut block left 2",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.01428,
+    0.07015,
+    0.23282
+   ]
+  },
+  "fuselage_5_nut_block_left_3": {
+   "label": "Fuselage 5 nut block left 3",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.00899,
+    0.1037,
+    0.23282
+   ]
+  },
+  "canopy_hatch": {
+   "label": "Canopy hatch",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "canopy_hatch",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.11733,
+    0.12652
+   ]
+  },
+  "canopy_glass": {
+   "label": "Canopy glass",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "canopy_glass",
+   "material": "bambu_petg_translucent",
+   "explode": [
+    0.0,
+    0.11721,
+    0.12752
+   ]
+  },
+  "canopy_tongue": {
+   "label": "Canopy tongue",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "canopy_hatch",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.13302,
+    0.17466
+   ]
+  },
+  "flying_wire_eye_pad_left": {
+   "label": "Flying wire eye pad left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "functional",
+   "material": "PLA",
+   "explode": [
+    -0.05169,
+    0.07322,
+    -0.08491
+   ]
+  },
+  "flying_wire_pant_guide_left": {
+   "label": "Flying wire pant guide left",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "functional",
+   "material": "PLA",
+   "explode": [
+    -0.11724,
+    -0.11299,
+    -0.10223
+   ]
+  },
+  "flying_wire_eye_pad_right": {
+   "label": "Flying wire eye pad right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "functional",
+   "material": "PLA",
+   "explode": [
+    0.05169,
+    0.07322,
+    -0.08491
+   ]
+  },
+  "flying_wire_pant_guide_right": {
+   "label": "Flying wire pant guide right",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "functional",
+   "material": "PLA",
+   "explode": [
+    0.11724,
+    -0.11299,
+    -0.10223
+   ]
+  },
+  "flying_wire_belly_support": {
+   "label": "Flying wire belly support",
+   "kind": "printed",
+   "group": "fuselage",
+   "role": "functional",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    -0.078,
+    -0.10193
+   ]
+  },
+  "wing_1_left": {
+   "label": "Wing 1 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing",
+   "material": "PLA",
+   "explode": [
+    -0.15769,
+    -0.01865,
+    -0.0751
+   ]
+  },
+  "wing_1_right": {
+   "label": "Wing 1 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing",
+   "material": "PLA",
+   "explode": [
+    0.15769,
+    -0.01865,
+    -0.0751
+   ]
+  },
+  "wing_2_left": {
+   "label": "Wing 2 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing",
+   "material": "PLA",
+   "explode": [
+    -0.24832,
+    -0.01381,
+    -0.07504
+   ]
+  },
+  "wing_2_right": {
+   "label": "Wing 2 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing",
+   "material": "PLA",
+   "explode": [
+    0.24832,
+    -0.01381,
+    -0.07504
+   ]
+  },
+  "wing_3_left": {
+   "label": "Wing 3 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing",
+   "material": "PLA",
+   "explode": [
+    -0.34372,
+    -0.00881,
+    -0.10169
+   ]
+  },
+  "wing_3_right": {
+   "label": "Wing 3 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing",
+   "material": "PLA",
+   "explode": [
+    0.34372,
+    -0.00881,
+    -0.10169
+   ]
+  },
+  "wing_tip_left": {
+   "label": "Wing tip left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing",
+   "material": "PLA",
+   "explode": [
+    -0.41968,
+    -0.00521,
+    -0.08951
+   ]
+  },
+  "wing_tip_right": {
+   "label": "Wing tip right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing",
+   "material": "PLA",
+   "explode": [
+    0.41968,
+    -0.00521,
+    -0.08951
+   ]
+  },
+  "aileron_hinge_1_left": {
+   "label": "Aileron hinge 1 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.22091,
+    -0.01628,
+    -0.04975
+   ]
+  },
+  "aileron_hinge_1_right": {
+   "label": "Aileron hinge 1 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.22091,
+    -0.01628,
+    -0.04975
+   ]
+  },
+  "aileron_hinge_2_left": {
+   "label": "Aileron hinge 2 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.28227,
+    -0.01272,
+    -0.04975
+   ]
+  },
+  "aileron_hinge_2_right": {
+   "label": "Aileron hinge 2 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.28227,
+    -0.01272,
+    -0.04975
+   ]
+  },
+  "aileron_hinge_3_left": {
+   "label": "Aileron hinge 3 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.35182,
+    -0.00869,
+    -0.04975
+   ]
+  },
+  "aileron_hinge_3_right": {
+   "label": "Aileron hinge 3 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.35182,
+    -0.00869,
+    -0.04975
+   ]
+  },
+  "aileron_1_left": {
+   "label": "Aileron 1 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    -0.21987,
+    -0.02099,
+    -0.02171
+   ]
+  },
+  "aileron_1_right": {
+   "label": "Aileron 1 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    0.21987,
+    -0.02099,
+    -0.02171
+   ]
+  },
+  "aileron_2_left": {
+   "label": "Aileron 2 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    -0.26654,
+    -0.01924,
+    -0.02162
+   ]
+  },
+  "aileron_2_right": {
+   "label": "Aileron 2 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    0.26654,
+    -0.01924,
+    -0.02162
+   ]
+  },
+  "aileron_3_left": {
+   "label": "Aileron 3 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    -0.34243,
+    -0.01034,
+    -0.02284
+   ]
+  },
+  "aileron_3_right": {
+   "label": "Aileron 3 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    0.34243,
+    -0.01034,
+    -0.02284
+   ]
+  },
+  "wing_tab_insert_1_left": {
+   "label": "Wing tab insert 1 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.10394,
+    -0.02039,
+    -0.13646
+   ]
+  },
+  "wing_tab_insert_1_right": {
+   "label": "Wing tab insert 1 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.10394,
+    -0.02039,
+    -0.13646
+   ]
+  },
+  "wing_tab_insert_2_left": {
+   "label": "Wing tab insert 2 left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.10394,
+    -0.02252,
+    -0.03909
+   ]
+  },
+  "wing_tab_insert_2_right": {
+   "label": "Wing tab insert 2 right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.10394,
+    -0.02252,
+    -0.03909
+   ]
+  },
+  "wing_root_extension_right": {
+   "label": "Wing root extension right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing_root_extension",
+   "material": "PLA",
+   "explode": [
+    0.09714,
+    -0.01583,
+    -0.07678
+   ]
+  },
+  "wing_root_extension_left": {
+   "label": "Wing root extension left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "wing_root_extension",
+   "material": "PLA",
+   "explode": [
+    -0.09714,
+    -0.01583,
+    -0.07678
+   ]
+  },
+  "aileron_servo_tray_left": {
+   "label": "Aileron servo tray left",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.2305,
+    -0.02057,
+    -0.0753
+   ]
+  },
+  "aileron_servo_tray_right": {
+   "label": "Aileron servo tray right",
+   "kind": "printed",
+   "group": "wing",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.2305,
+    -0.02057,
+    -0.0753
+   ]
+  },
+  "horizontal_stab_right": {
+   "label": "Horizontal stab right",
+   "kind": "printed",
+   "group": "tail",
+   "role": "tail",
+   "material": "PLA",
+   "explode": [
+    0.08693,
+    0.04214,
+    0.19925
+   ]
+  },
+  "horizontal_stab_left": {
+   "label": "Horizontal stab left",
+   "kind": "printed",
+   "group": "tail",
+   "role": "tail",
+   "material": "PLA",
+   "explode": [
+    -0.08693,
+    0.04214,
+    0.19925
+   ]
+  },
+  "stab_tab_1_right": {
+   "label": "Stab tab 1 right",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.0469,
+    0.04212,
+    0.18427
+   ]
+  },
+  "stab_tab_1_left": {
+   "label": "Stab tab 1 left",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.0469,
+    0.04212,
+    0.18427
+   ]
+  },
+  "stab_tab_2_right": {
+   "label": "Stab tab 2 right",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.03787,
+    0.04212,
+    0.217
+   ]
+  },
+  "stab_tab_2_left": {
+   "label": "Stab tab 2 left",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.03787,
+    0.04212,
+    0.217
+   ]
+  },
+  "elevator_horn": {
+   "label": "Elevator horn",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.0018,
+    0.03174,
+    0.23861
+   ]
+  },
+  "elevator_key_right": {
+   "label": "Elevator key right",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.0284,
+    0.04212,
+    0.23774
+   ]
+  },
+  "elevator_key_left": {
+   "label": "Elevator key left",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.0284,
+    0.04212,
+    0.23774
+   ]
+  },
+  "elevator_inner_right": {
+   "label": "Elevator inner right",
+   "kind": "printed",
+   "group": "tail",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    0.05416,
+    0.04227,
+    0.25892
+   ]
+  },
+  "elevator_outer_right": {
+   "label": "Elevator outer right",
+   "kind": "printed",
+   "group": "tail",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    0.11503,
+    0.04211,
+    0.25551
+   ]
+  },
+  "elevator_inner_left": {
+   "label": "Elevator inner left",
+   "kind": "printed",
+   "group": "tail",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    -0.05416,
+    0.04227,
+    0.25892
+   ]
+  },
+  "elevator_outer_left": {
+   "label": "Elevator outer left",
+   "kind": "printed",
+   "group": "tail",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    -0.11503,
+    0.04211,
+    0.25551
+   ]
+  },
+  "elevator_hinge_1_left": {
+   "label": "Elevator hinge 1 left",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.04336,
+    0.04212,
+    0.23319
+   ]
+  },
+  "elevator_hinge_1_right": {
+   "label": "Elevator hinge 1 right",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.04336,
+    0.04212,
+    0.23319
+   ]
+  },
+  "elevator_hinge_2_left": {
+   "label": "Elevator hinge 2 left",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.07936,
+    0.04212,
+    0.23319
+   ]
+  },
+  "elevator_hinge_2_right": {
+   "label": "Elevator hinge 2 right",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.07936,
+    0.04212,
+    0.23319
+   ]
+  },
+  "elevator_hinge_3_left": {
+   "label": "Elevator hinge 3 left",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.11209,
+    0.04212,
+    0.23319
+   ]
+  },
+  "elevator_hinge_3_right": {
+   "label": "Elevator hinge 3 right",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.11209,
+    0.04212,
+    0.23319
+   ]
+  },
+  "rudder_upper_with_horn": {
+   "label": "Rudder upper with horn",
+   "kind": "printed",
+   "group": "tail",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    0.00262,
+    0.09545,
+    0.28316
+   ]
+  },
+  "rudder_lower_with_horn": {
+   "label": "Rudder lower with horn",
+   "kind": "printed",
+   "group": "tail",
+   "role": "control_surface",
+   "material": "PLA",
+   "explode": [
+    0.00261,
+    -0.00904,
+    0.28784
+   ]
+  },
+  "rudder_hinge_1": {
+   "label": "Rudder hinge 1",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    -0.01957,
+    0.25797
+   ]
+  },
+  "rudder_hinge_2": {
+   "label": "Rudder hinge 2",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.00497,
+    0.25797
+   ]
+  },
+  "rudder_hinge_3": {
+   "label": "Rudder hinge 3",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.06634,
+    0.25797
+   ]
+  },
+  "rudder_hinge_4": {
+   "label": "Rudder hinge 4",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.09988,
+    0.25797
+   ]
+  },
+  "rudder_hinge_5": {
+   "label": "Rudder hinge 5",
+   "kind": "printed",
+   "group": "tail",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    0.14816,
+    0.25797
+   ]
+  },
+  "tail_wheel_fairing": {
+   "label": "Tail wheel fairing",
+   "kind": "printed",
+   "group": "tail",
+   "role": "fairing",
+   "material": "PLA",
+   "explode": [
+    0.0,
+    -0.0437,
+    0.26316
+   ]
+  },
+  "tail_wheel_hub": {
+   "label": "Tail wheel hub",
+   "kind": "printed",
+   "group": "tail",
+   "role": "wheel_hub",
+   "material": "sunlu_pla_plus_2",
+   "explode": [
+    0.0,
+    -0.05156,
+    0.26691
+   ]
+  },
+  "tail_wheel_tire": {
+   "label": "Tail wheel tire",
+   "kind": "printed",
+   "group": "tail",
+   "role": "wheel_tire",
+   "material": "siraya_tech_tpu_air_75a",
+   "explode": [
+    0.0,
+    -0.05156,
+    0.26691
+   ]
+  },
+  "gear_leg_inner_right": {
+   "label": "Gear leg inner right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "landing_gear",
+   "material": "PLA",
+   "explode": [
+    0.10565,
+    -0.05787,
+    -0.07556
+   ]
+  },
+  "gear_leg_outer_right": {
+   "label": "Gear leg outer right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "landing_gear",
+   "material": "PLA",
+   "explode": [
+    0.11187,
+    -0.05943,
+    -0.07523
+   ]
+  },
+  "gear_leg_sleeve_right": {
+   "label": "Gear leg sleeve right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "gear_skin",
+   "material": "PLA",
+   "explode": [
+    0.10883,
+    -0.0725,
+    -0.09627
+   ]
+  },
+  "gear_leg_inner_left": {
+   "label": "Gear leg inner left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "landing_gear",
+   "material": "PLA",
+   "explode": [
+    -0.10565,
+    -0.05787,
+    -0.07556
+   ]
+  },
+  "gear_leg_outer_left": {
+   "label": "Gear leg outer left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "landing_gear",
+   "material": "PLA",
+   "explode": [
+    -0.11187,
+    -0.05943,
+    -0.07523
+   ]
+  },
+  "gear_leg_sleeve_left": {
+   "label": "Gear leg sleeve left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "gear_skin",
+   "material": "PLA",
+   "explode": [
+    -0.10883,
+    -0.0725,
+    -0.09627
+   ]
+  },
+  "gear_pant_nose_right": {
+   "label": "Gear pant nose right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "gear_pant",
+   "material": "PLA",
+   "explode": [
+    0.10867,
+    -0.12774,
+    -0.18666
+   ]
+  },
+  "gear_pant_tail_right": {
+   "label": "Gear pant tail right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "gear_pant",
+   "material": "PLA",
+   "explode": [
+    0.10867,
+    -0.1151,
+    -0.10509
+   ]
+  },
+  "gear_pant_pin_1_right": {
+   "label": "Gear pant pin 1 right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.12439,
+    -0.15072,
+    -0.15746
+   ]
+  },
+  "gear_pant_pin_2_right": {
+   "label": "Gear pant pin 2 right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.11479,
+    -0.10115,
+    -0.15746
+   ]
+  },
+  "gear_pant_pin_3_right": {
+   "label": "Gear pant pin 3 right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.09295,
+    -0.15072,
+    -0.15746
+   ]
+  },
+  "gear_pant_pin_4_right": {
+   "label": "Gear pant pin 4 right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    0.10254,
+    -0.10116,
+    -0.15746
+   ]
+  },
+  "gear_pant_nose_left": {
+   "label": "Gear pant nose left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "gear_pant",
+   "material": "PLA",
+   "explode": [
+    -0.10867,
+    -0.12774,
+    -0.18666
+   ]
+  },
+  "gear_pant_tail_left": {
+   "label": "Gear pant tail left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "gear_pant",
+   "material": "PLA",
+   "explode": [
+    -0.10867,
+    -0.1151,
+    -0.10509
+   ]
+  },
+  "gear_pant_pin_1_left": {
+   "label": "Gear pant pin 1 left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.12439,
+    -0.15072,
+    -0.15746
+   ]
+  },
+  "gear_pant_pin_2_left": {
+   "label": "Gear pant pin 2 left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.11479,
+    -0.10115,
+    -0.15746
+   ]
+  },
+  "gear_pant_pin_3_left": {
+   "label": "Gear pant pin 3 left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.09295,
+    -0.15072,
+    -0.15746
+   ]
+  },
+  "gear_pant_pin_4_left": {
+   "label": "Gear pant pin 4 left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "solid_small",
+   "material": "PLA",
+   "explode": [
+    -0.10254,
+    -0.10116,
+    -0.15746
+   ]
+  },
+  "gear_wheel_hub_right": {
+   "label": "Gear wheel hub right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "wheel_hub",
+   "material": "sunlu_pla_plus_2",
+   "explode": [
+    0.10867,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_tire_inner_right": {
+   "label": "Gear tire inner right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "wheel_tire",
+   "material": "siraya_tech_tpu_air_75a",
+   "explode": [
+    0.10328,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_tire_outer_right": {
+   "label": "Gear tire outer right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "wheel_tire",
+   "material": "siraya_tech_tpu_air_75a",
+   "explode": [
+    0.11405,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_wheel_hub_left": {
+   "label": "Gear wheel hub left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "wheel_hub",
+   "material": "sunlu_pla_plus_2",
+   "explode": [
+    -0.10867,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_tire_inner_left": {
+   "label": "Gear tire inner left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "wheel_tire",
+   "material": "siraya_tech_tpu_air_75a",
+   "explode": [
+    -0.10328,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_tire_outer_left": {
+   "label": "Gear tire outer left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "wheel_tire",
+   "material": "siraya_tech_tpu_air_75a",
+   "explode": [
+    -0.11405,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_slider_right": {
+   "label": "Gear slider right",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "durable",
+   "material": "sunlu_petg_cf",
+   "explode": [
+    0.10867,
+    -0.09321,
+    -0.14125
+   ]
+  },
+  "gear_bumper": {
+   "label": "Gear bumper",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "flexible",
+   "material": "bambu_tpu_95a_hf",
+   "explode": [
+    0.10867,
+    -0.03464,
+    -0.12334
+   ]
+  },
+  "gear_slider_left": {
+   "label": "Gear slider left",
+   "kind": "printed",
+   "group": "landing_gear",
+   "role": "durable",
+   "material": "sunlu_petg_cf",
+   "explode": [
+    -0.10867,
+    -0.09321,
+    -0.14125
+   ]
+  },
+  "servo_rudder": {
+   "label": "Servo rudder",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "servo",
+   "item": "Servomy SDS017",
+   "material": null,
+   "massG": 23.0,
+   "explode": [
+    0.03469,
+    0.00966,
+    -0.08429
+   ]
+  },
+  "rudder_servo_lead": {
+   "label": "Rudder servo lead",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Servomy SDS017 servo lead",
+   "material": null,
+   "massG": 0.0,
+   "lengthMm": 110,
+   "explode": [
+    0.01892,
+    0.0004,
+    -0.1036
+   ]
+  },
+  "rudder_plug_servo": {
+   "label": "Rudder plug servo",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "plug",
+   "item": "Servomy SDS017 lead plug (JR)",
+   "material": null,
+   "massG": 0.0,
+   "explode": [
+    -0.00183,
+    -0.00197,
+    -0.09643
+   ]
+  },
+  "servo_elevator": {
+   "label": "Servo elevator",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "servo",
+   "item": "Servomy SDS017",
+   "material": null,
+   "massG": 23.0,
+   "explode": [
+    -0.03469,
+    0.00966,
+    -0.08429
+   ]
+  },
+  "elevator_servo_lead": {
+   "label": "Elevator servo lead",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Servomy SDS017 servo lead",
+   "material": null,
+   "massG": 0.0,
+   "lengthMm": 115,
+   "explode": [
+    -0.02024,
+    -6e-05,
+    -0.10489
+   ]
+  },
+  "elevator_plug_servo": {
+   "label": "Elevator plug servo",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "plug",
+   "item": "Servomy SDS017 lead plug (JR)",
+   "material": null,
+   "massG": 0.0,
+   "explode": [
+    -0.0,
+    -0.00197,
+    -0.09643
+   ]
+  },
+  "servo_aileron_left": {
+   "label": "Servo aileron left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "servo",
+   "item": "Servomy SDS017",
+   "material": null,
+   "massG": 23.0,
+   "explode": [
+    -0.2296,
+    -0.0232,
+    -0.07552
+   ]
+  },
+  "aileron_servo_lead_left": {
+   "label": "Aileron servo lead left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Servomy SDS017 servo lead",
+   "material": null,
+   "massG": 0.0,
+   "lengthMm": 315,
+   "explode": [
+    -0.13043,
+    -0.02359,
+    -0.08359
+   ]
+  },
+  "aileron_plug_servo_left": {
+   "label": "Aileron plug servo left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "plug",
+   "item": "Servomy SDS017 lead plug (JR)",
+   "material": null,
+   "massG": 0.0,
+   "explode": [
+    -0.03369,
+    -0.02126,
+    -0.08
+   ]
+  },
+  "servo_aileron_right": {
+   "label": "Servo aileron right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "servo",
+   "item": "Servomy SDS017",
+   "material": null,
+   "massG": 23.0,
+   "explode": [
+    0.2296,
+    -0.0232,
+    -0.07552
+   ]
+  },
+  "aileron_servo_lead_right": {
+   "label": "Aileron servo lead right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Servomy SDS017 servo lead",
+   "material": null,
+   "massG": 0.0,
+   "lengthMm": 315,
+   "explode": [
+    0.13043,
+    -0.02359,
+    -0.08359
+   ]
+  },
+  "aileron_plug_servo_right": {
+   "label": "Aileron plug servo right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "plug",
+   "item": "Servomy SDS017 lead plug (JR)",
+   "material": null,
+   "massG": 0.0,
+   "explode": [
+    0.03369,
+    -0.02126,
+    -0.08
+   ]
+  },
+  "receiver": {
+   "label": "Spektrum AR637T",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "receiver",
+   "item": "Spektrum AR637T",
+   "material": null,
+   "massG": 12.0,
+   "explode": [
+    0.0,
+    -0.00139,
+    -0.07681
+   ]
+  },
+  "motor": {
+   "label": "SunnySky X4125 V3 420KV",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "motor",
+   "item": "SunnySky X4125 V3 420KV",
+   "material": null,
+   "massG": 351.0,
+   "explode": [
+    -0.00261,
+    0.01734,
+    -0.25864
+   ]
+  },
+  "prop": {
+   "label": "SunnySky Eolo 15x10",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "propeller",
+   "item": "SunnySky Eolo 15x10",
+   "material": null,
+   "massG": 42.0,
+   "explode": [
+    0.00125,
+    0.01732,
+    -0.30182
+   ]
+  },
+  "prop_washer": {
+   "label": "X4125 prop washer",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "washer",
+   "item": "X4125 prop washer",
+   "material": null,
+   "massG": 5.13,
+   "explode": [
+    0.00158,
+    0.01732,
+    -0.30671
+   ]
+  },
+  "prop_nut": {
+   "label": "X4125 bullet nut",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "X4125 bullet nut",
+   "material": null,
+   "massG": 7.07,
+   "explode": [
+    0.00168,
+    0.01732,
+    -0.31354
+   ]
+  },
+  "esc": {
+   "label": "Spektrum Avian 100A Smart ESC (SPMXAE1100)",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "esc",
+   "item": "Spektrum Avian 100A Smart ESC (SPMXAE1100)",
+   "material": null,
+   "massG": 126.0,
+   "explode": [
+    0.0,
+    -0.01637,
+    -0.17299
+   ]
+  },
+  "battery": {
+   "label": "Spektrum Smart G2 6S 5000mAh 50C IC5 (SPMX56S50)",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "battery",
+   "item": "Spektrum Smart G2 6S 5000mAh 50C IC5 (SPMX56S50)",
+   "material": null,
+   "massG": 770.0,
+   "explode": [
+    0.0,
+    0.02786,
+    -0.15896
+   ]
+  },
+  "spar_front": {
+   "label": "Spar front",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "tube",
+   "item": "Carbon tube 10 x 8 mm",
+   "material": null,
+   "massG": 30.64,
+   "size": "10\u00d78 mm",
+   "lengthMm": 723,
+   "explode": [
+    0.0,
+    -0.02039,
+    -0.11494
+   ]
+  },
+  "spar_rear": {
+   "label": "Spar rear",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "tube",
+   "item": "Carbon tube 10 x 8 mm",
+   "material": null,
+   "massG": 23.13,
+   "size": "10\u00d78 mm",
+   "lengthMm": 545,
+   "explode": [
+    0.0,
+    -0.02252,
+    -0.05112
+   ]
+  },
+  "stab_tube": {
+   "label": "Stab tube",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "tube",
+   "item": "Carbon tube 6 x 5 mm",
+   "material": null,
+   "massG": 5.14,
+   "size": "6\u00d75 mm",
+   "lengthMm": 395,
+   "explode": [
+    0.0,
+    0.04212,
+    0.20718
+   ]
+  },
+  "pushrod_elevator_tube": {
+   "label": "Pushrod elevator tube",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "tube",
+   "item": "Carbon tube 3 x 2 mm",
+   "material": null,
+   "massG": 2.64,
+   "size": "3\u00d72 mm",
+   "lengthMm": 448,
+   "explode": [
+    -0.01329,
+    0.02167,
+    0.0916
+   ]
+  },
+  "pushrod_rudder_tube": {
+   "label": "Pushrod rudder tube",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "tube",
+   "item": "Carbon tube 3 x 2 mm",
+   "material": null,
+   "massG": 2.76,
+   "size": "3\u00d72 mm",
+   "lengthMm": 468,
+   "explode": [
+    0.02212,
+    0.02167,
+    0.09798
+   ]
+  },
+  "tail_pin_bottom": {
+   "label": "Tail pin bottom",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "tube",
+   "item": "Carbon tube 3 x 2 mm",
+   "material": null,
+   "massG": 0.09,
+   "size": "3\u00d72 mm",
+   "lengthMm": 16,
+   "explode": [
+    0.0,
+    -0.03675,
+    0.23582
+   ]
+  },
+  "tail_pin_top": {
+   "label": "Tail pin top",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "tube",
+   "item": "Carbon tube 3 x 2 mm",
+   "material": null,
+   "massG": 0.09,
+   "size": "3\u00d72 mm",
+   "lengthMm": 16,
+   "explode": [
+    0.0,
+    0.15225,
+    0.23582
+   ]
+  },
+  "tail_wheel_axle": {
+   "label": "Tail wheel axle",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Carbon rod 2 mm (solid)",
+   "material": null,
+   "massG": 0.08,
+   "size": "2 mm",
+   "lengthMm": 17,
+   "explode": [
+    0.0,
+    -0.05156,
+    0.26691
+   ]
+  },
+  "tail_wheel_pin_front": {
+   "label": "Tail wheel pin front",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Carbon rod 2 mm (solid)",
+   "material": null,
+   "massG": 0.08,
+   "size": "2 mm",
+   "lengthMm": 16,
+   "explode": [
+    0.0,
+    -0.03536,
+    0.27774
+   ]
+  },
+  "tail_wheel_pin_rear": {
+   "label": "Tail wheel pin rear",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Carbon rod 2 mm (solid)",
+   "material": null,
+   "massG": 0.08,
+   "size": "2 mm",
+   "lengthMm": 16,
+   "explode": [
+    0.0,
+    -0.03311,
+    0.29173
+   ]
+  },
+  "joiner_left": {
+   "label": "Joiner left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "tube",
+   "item": "Carbon tube 6 x 5 mm",
+   "material": null,
+   "massG": 6.38,
+   "size": "6\u00d75 mm",
+   "lengthMm": 491,
+   "explode": [
+    -0.26221,
+    -0.0125,
+    -0.09555
+   ]
+  },
+  "joiner_right": {
+   "label": "Joiner right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "tube",
+   "item": "Carbon tube 6 x 5 mm",
+   "material": null,
+   "massG": 6.38,
+   "size": "6\u00d75 mm",
+   "lengthMm": 491,
+   "explode": [
+    0.26221,
+    -0.0125,
+    -0.09555
+   ]
+  },
+  "engine_ignition_lead_1": {
+   "label": "Engine ignition lead 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Filament 1.75 mm",
+   "material": null,
+   "massG": 0.11,
+   "size": "1.75 mm",
+   "lengthMm": 38,
+   "explode": [
+    -0.00177,
+    0.06137,
+    -0.26513
+   ]
+  },
+  "engine_ignition_lead_2": {
+   "label": "Engine ignition lead 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Filament 1.75 mm",
+   "material": null,
+   "massG": 0.11,
+   "size": "1.75 mm",
+   "lengthMm": 38,
+   "explode": [
+    0.02781,
+    0.05172,
+    -0.26513
+   ]
+  },
+  "engine_ignition_lead_3": {
+   "label": "Engine ignition lead 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Filament 1.75 mm",
+   "material": null,
+   "massG": 0.11,
+   "size": "1.75 mm",
+   "lengthMm": 38,
+   "explode": [
+    0.04329,
+    0.02592,
+    -0.26513
+   ]
+  },
+  "engine_ignition_lead_4": {
+   "label": "Engine ignition lead 4",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Filament 1.75 mm",
+   "material": null,
+   "massG": 0.11,
+   "size": "1.75 mm",
+   "lengthMm": 38,
+   "explode": [
+    0.03866,
+    -0.00389,
+    -0.26513
+   ]
+  },
+  "engine_ignition_lead_5": {
+   "label": "Engine ignition lead 5",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Filament 1.75 mm",
+   "material": null,
+   "massG": 0.11,
+   "size": "1.75 mm",
+   "lengthMm": 38,
+   "explode": [
+    0.0158,
+    -0.0239,
+    -0.26513
+   ]
+  },
+  "engine_ignition_lead_6": {
+   "label": "Engine ignition lead 6",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Filament 1.75 mm",
+   "material": null,
+   "massG": 0.11,
+   "size": "1.75 mm",
+   "lengthMm": 38,
+   "explode": [
+    -0.01392,
+    -0.02442,
+    -0.26513
+   ]
+  },
+  "engine_ignition_lead_7": {
+   "label": "Engine ignition lead 7",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Filament 1.75 mm",
+   "material": null,
+   "massG": 0.11,
+   "size": "1.75 mm",
+   "lengthMm": 38,
+   "explode": [
+    -0.0379,
+    -0.00545,
+    -0.26513
+   ]
+  },
+  "engine_ignition_lead_8": {
+   "label": "Engine ignition lead 8",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Filament 1.75 mm",
+   "material": null,
+   "massG": 0.11,
+   "size": "1.75 mm",
+   "lengthMm": 38,
+   "explode": [
+    -0.04356,
+    0.0235,
+    -0.26513
+   ]
+  },
+  "engine_ignition_lead_9": {
+   "label": "Engine ignition lead 9",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Filament 1.75 mm",
+   "material": null,
+   "massG": 0.11,
+   "size": "1.75 mm",
+   "lengthMm": 38,
+   "explode": [
+    -0.02905,
+    0.05074,
+    -0.26513
+   ]
+  },
+  "flying_wire_left": {
+   "label": "Flying wire left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Stainless beading wire 0.46 mm",
+   "material": null,
+   "massG": 1.85,
+   "size": "0.46 mm",
+   "lengthMm": 1425,
+   "explode": [
+    -0.15828,
+    -0.01973,
+    -0.08589
+   ]
+  },
+  "flying_wire_right": {
+   "label": "Flying wire right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Stainless beading wire 0.46 mm",
+   "material": null,
+   "massG": 1.85,
+   "size": "0.46 mm",
+   "lengthMm": 1425,
+   "explode": [
+    0.15828,
+    -0.01973,
+    -0.08589
+   ]
+  },
+  "flying_wire_belly": {
+   "label": "Flying wire belly",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Stainless beading wire 0.46 mm",
+   "material": null,
+   "massG": 0.46,
+   "size": "0.46 mm",
+   "lengthMm": 353,
+   "explode": [
+    0.0,
+    -0.09395,
+    -0.10185
+   ]
+  },
+  "pushrod_elevator_wire": {
+   "label": "Pushrod elevator wire",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Music wire 2 mm",
+   "material": null,
+   "massG": 15.54,
+   "size": "2 mm",
+   "lengthMm": 556,
+   "explode": [
+    -0.01351,
+    0.01957,
+    0.07369
+   ]
+  },
+  "pushrod_rudder_wire": {
+   "label": "Pushrod rudder wire",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Music wire 2 mm",
+   "material": null,
+   "massG": 16.62,
+   "size": "2 mm",
+   "lengthMm": 599,
+   "explode": [
+    0.02278,
+    0.01957,
+    0.08719
+   ]
+  },
+  "aileron_extension_left": {
+   "label": "Aileron extension left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Spektrum 9\" heavy-duty servo extension (SPMA3002)",
+   "material": null,
+   "massG": 6.19,
+   "lengthMm": 100,
+   "explode": [
+    -0.01195,
+    -0.01162,
+    -0.09422
+   ]
+  },
+  "aileron_plug_extension_servo_end_left": {
+   "label": "Aileron plug extension servo end left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "plug",
+   "item": "JR servo plug",
+   "material": null,
+   "massG": 0.0,
+   "explode": [
+    -0.02433,
+    -0.02126,
+    -0.08
+   ]
+  },
+  "aileron_plug_extension_rx_end_left": {
+   "label": "Aileron plug extension rx end left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "plug",
+   "item": "JR servo plug",
+   "material": null,
+   "massG": 0.0,
+   "explode": [
+    -0.0055,
+    -0.00197,
+    -0.09643
+   ]
+  },
+  "pushrod_aileron_wire_left": {
+   "label": "Pushrod aileron wire left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Music wire 2 mm",
+   "material": null,
+   "massG": 3.6,
+   "size": "2 mm",
+   "lengthMm": 73,
+   "explode": [
+    -0.23771,
+    -0.02919,
+    -0.06167
+   ]
+  },
+  "aileron_extension_right": {
+   "label": "Aileron extension right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Spektrum 9\" heavy-duty servo extension (SPMA3002)",
+   "material": null,
+   "massG": 6.57,
+   "lengthMm": 106,
+   "explode": [
+    0.01011,
+    -0.01162,
+    -0.09422
+   ]
+  },
+  "aileron_plug_extension_servo_end_right": {
+   "label": "Aileron plug extension servo end right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "plug",
+   "item": "JR servo plug",
+   "material": null,
+   "massG": 0.0,
+   "explode": [
+    0.02433,
+    -0.02126,
+    -0.08
+   ]
+  },
+  "aileron_plug_extension_rx_end_right": {
+   "label": "Aileron plug extension rx end right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "plug",
+   "item": "JR servo plug",
+   "material": null,
+   "massG": 0.0,
+   "explode": [
+    0.00183,
+    -0.00197,
+    -0.09643
+   ]
+  },
+  "pushrod_aileron_wire_right": {
+   "label": "Pushrod aileron wire right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "wire",
+   "item": "Music wire 2 mm",
+   "material": null,
+   "massG": 3.6,
+   "size": "2 mm",
+   "lengthMm": 73,
+   "explode": [
+    0.23771,
+    -0.02919,
+    -0.06167
+   ]
+  },
+  "tail_screw_right_1": {
+   "label": "Tail screw right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 15 nylon pan head machine screw (white)",
+   "material": null,
+   "massG": 0.15,
+   "explode": [
+    0.01309,
+    -0.01037,
+    0.23327
+   ]
+  },
+  "tail_screw_left_1": {
+   "label": "Tail screw left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 15 nylon pan head machine screw (white)",
+   "material": null,
+   "massG": 0.15,
+   "explode": [
+    -0.01309,
+    -0.01037,
+    0.23327
+   ]
+  },
+  "tail_screw_right_2": {
+   "label": "Tail screw right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 15 nylon pan head machine screw (white)",
+   "material": null,
+   "massG": 0.15,
+   "explode": [
+    0.01129,
+    0.07063,
+    0.23327
+   ]
+  },
+  "tail_screw_left_2": {
+   "label": "Tail screw left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 15 nylon pan head machine screw (white)",
+   "material": null,
+   "massG": 0.15,
+   "explode": [
+    -0.01129,
+    0.07063,
+    0.23327
+   ]
+  },
+  "tail_screw_right_3": {
+   "label": "Tail screw right 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 15 nylon pan head machine screw (white)",
+   "material": null,
+   "massG": 0.15,
+   "explode": [
+    0.00777,
+    0.10418,
+    0.23327
+   ]
+  },
+  "tail_screw_left_3": {
+   "label": "Tail screw left 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 15 nylon pan head machine screw (white)",
+   "material": null,
+   "massG": 0.15,
+   "explode": [
+    -0.00777,
+    0.10418,
+    0.23327
+   ]
+  },
+  "tail_nut_right_1": {
+   "label": "Tail nut right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.06,
+   "explode": [
+    0.01309,
+    -0.01037,
+    0.23066
+   ]
+  },
+  "tail_nut_left_1": {
+   "label": "Tail nut left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.06,
+   "explode": [
+    -0.01309,
+    -0.01037,
+    0.23066
+   ]
+  },
+  "tail_nut_right_2": {
+   "label": "Tail nut right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.06,
+   "explode": [
+    0.01129,
+    0.07063,
+    0.23066
+   ]
+  },
+  "tail_nut_left_2": {
+   "label": "Tail nut left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.06,
+   "explode": [
+    -0.01129,
+    0.07063,
+    0.23066
+   ]
+  },
+  "tail_nut_right_3": {
+   "label": "Tail nut right 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.06,
+   "explode": [
+    0.00777,
+    0.10418,
+    0.23066
+   ]
+  },
+  "tail_nut_left_3": {
+   "label": "Tail nut left 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.06,
+   "explode": [
+    -0.00777,
+    0.10418,
+    0.23066
+   ]
+  },
+  "stab_tab_screw_1_right": {
+   "label": "Stab tab screw 1 right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2.5 x 10 nylon flat head machine screw (white)",
+   "material": null,
+   "massG": 0.05,
+   "explode": [
+    0.0499,
+    0.04064,
+    0.18427
+   ]
+  },
+  "stab_tab_screw_1_left": {
+   "label": "Stab tab screw 1 left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2.5 x 10 nylon flat head machine screw (white)",
+   "material": null,
+   "massG": 0.05,
+   "explode": [
+    -0.0499,
+    0.04064,
+    0.18427
+   ]
+  },
+  "stab_tab_screw_2_right": {
+   "label": "Stab tab screw 2 right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2.5 x 10 nylon flat head machine screw (white)",
+   "material": null,
+   "massG": 0.05,
+   "explode": [
+    0.04087,
+    0.03998,
+    0.217
+   ]
+  },
+  "stab_tab_screw_2_left": {
+   "label": "Stab tab screw 2 left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2.5 x 10 nylon flat head machine screw (white)",
+   "material": null,
+   "massG": 0.05,
+   "explode": [
+    -0.04087,
+    0.03998,
+    0.217
+   ]
+  },
+  "stab_tab_nut_1_right": {
+   "label": "Stab tab nut 1 right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M2.5 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.04,
+   "explode": [
+    0.0499,
+    0.0423,
+    0.18427
+   ]
+  },
+  "stab_tab_nut_1_left": {
+   "label": "Stab tab nut 1 left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M2.5 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.04,
+   "explode": [
+    -0.0499,
+    0.0423,
+    0.18427
+   ]
+  },
+  "stab_tab_nut_2_right": {
+   "label": "Stab tab nut 2 right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M2.5 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.04,
+   "explode": [
+    0.04087,
+    0.0423,
+    0.217
+   ]
+  },
+  "stab_tab_nut_2_left": {
+   "label": "Stab tab nut 2 left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M2.5 nylon hex nut (white)",
+   "material": null,
+   "massG": 0.04,
+   "explode": [
+    -0.04087,
+    0.0423,
+    0.217
+   ]
+  },
+  "cowl_screw_1": {
+   "label": "Cowl screw 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    0.0,
+    0.10543,
+    -0.21159
+   ]
+  },
+  "cowl_screw_2": {
+   "label": "Cowl screw 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    0.07665,
+    0.06182,
+    -0.21159
+   ]
+  },
+  "cowl_screw_3": {
+   "label": "Cowl screw 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    0.07665,
+    -0.02732,
+    -0.21159
+   ]
+  },
+  "cowl_screw_4": {
+   "label": "Cowl screw 4",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    0.0,
+    -0.07094,
+    -0.21159
+   ]
+  },
+  "cowl_screw_5": {
+   "label": "Cowl screw 5",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    -0.07665,
+    -0.02732,
+    -0.21159
+   ]
+  },
+  "cowl_screw_6": {
+   "label": "Cowl screw 6",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    -0.07665,
+    0.06182,
+    -0.21159
+   ]
+  },
+  "frame_rail_screw_right_upper": {
+   "label": "Frame rail screw right upper",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    0.04553,
+    0.05955,
+    -0.22403
+   ]
+  },
+  "frame_rail_screw_right_middle": {
+   "label": "Frame rail screw right middle",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    0.04553,
+    0.01843,
+    -0.22403
+   ]
+  },
+  "frame_rail_screw_right_lower": {
+   "label": "Frame rail screw right lower",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    0.04553,
+    -0.02255,
+    -0.22403
+   ]
+  },
+  "frame_rail_screw_left_upper": {
+   "label": "Frame rail screw left upper",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    -0.04553,
+    0.05955,
+    -0.22403
+   ]
+  },
+  "frame_rail_screw_left_middle": {
+   "label": "Frame rail screw left middle",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    -0.04553,
+    0.01843,
+    -0.22403
+   ]
+  },
+  "frame_rail_screw_left_lower": {
+   "label": "Frame rail screw left lower",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    -0.04553,
+    -0.02255,
+    -0.22403
+   ]
+  },
+  "frame_thrust_bolt_1": {
+   "label": "Frame thrust bolt 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    0.01391,
+    0.03123,
+    -0.25739
+   ]
+  },
+  "frame_thrust_bolt_2": {
+   "label": "Frame thrust bolt 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    -0.01392,
+    0.03123,
+    -0.25739
+   ]
+  },
+  "frame_thrust_bolt_3": {
+   "label": "Frame thrust bolt 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    -0.01392,
+    0.0034,
+    -0.25739
+   ]
+  },
+  "frame_thrust_bolt_4": {
+   "label": "Frame thrust bolt 4",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.7,
+   "explode": [
+    0.01391,
+    0.0034,
+    -0.25739
+   ]
+  },
+  "cowl_nut_1": {
+   "label": "Cowl nut 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.0,
+    0.10271,
+    -0.21159
+   ]
+  },
+  "cowl_nut_2": {
+   "label": "Cowl nut 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.07529,
+    0.06072,
+    -0.21159
+   ]
+  },
+  "cowl_nut_3": {
+   "label": "Cowl nut 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.07529,
+    -0.02622,
+    -0.21159
+   ]
+  },
+  "cowl_nut_4": {
+   "label": "Cowl nut 4",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.0,
+    -0.06822,
+    -0.21159
+   ]
+  },
+  "cowl_nut_5": {
+   "label": "Cowl nut 5",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.07529,
+    -0.02622,
+    -0.21159
+   ]
+  },
+  "cowl_nut_6": {
+   "label": "Cowl nut 6",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.07529,
+    0.06072,
+    -0.21159
+   ]
+  },
+  "gear_top_nut_left_1": {
+   "label": "Gear top nut left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.09843,
+    -0.02121,
+    -0.15203
+   ]
+  },
+  "gear_top_nut_left_2": {
+   "label": "Gear top nut left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.09843,
+    -0.02601,
+    -0.00983
+   ]
+  },
+  "gear_half_nut_left_1": {
+   "label": "Gear half nut left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.10597,
+    -0.0919,
+    -0.13387
+   ]
+  },
+  "gear_half_nut_left_2": {
+   "label": "Gear half nut left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.10597,
+    -0.06122,
+    -0.13837
+   ]
+  },
+  "gear_half_nut_left_3": {
+   "label": "Gear half nut left 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.10597,
+    -0.0469,
+    -0.11996
+   ]
+  },
+  "gear_top_nut_left_3": {
+   "label": "Gear top nut left 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.09843,
+    -0.02061,
+    -0.10073
+   ]
+  },
+  "gear_top_nut_right_1": {
+   "label": "Gear top nut right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.09843,
+    -0.02121,
+    -0.15203
+   ]
+  },
+  "gear_top_nut_right_2": {
+   "label": "Gear top nut right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.09843,
+    -0.02601,
+    -0.00983
+   ]
+  },
+  "gear_half_nut_right_1": {
+   "label": "Gear half nut right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.10597,
+    -0.0919,
+    -0.13387
+   ]
+  },
+  "gear_half_nut_right_2": {
+   "label": "Gear half nut right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.10597,
+    -0.06122,
+    -0.13837
+   ]
+  },
+  "gear_half_nut_right_3": {
+   "label": "Gear half nut right 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.10597,
+    -0.0469,
+    -0.11996
+   ]
+  },
+  "gear_top_nut_right_3": {
+   "label": "Gear top nut right 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.09843,
+    -0.02061,
+    -0.10073
+   ]
+  },
+  "gear_fork_nut_right": {
+   "label": "Gear fork nut right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.10975,
+    -0.04611,
+    -0.12685
+   ]
+  },
+  "gear_fork_nut_left": {
+   "label": "Gear fork nut left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.10975,
+    -0.04611,
+    -0.12685
+   ]
+  },
+  "frame_rail_nut_right_upper": {
+   "label": "Frame rail nut right upper",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.04553,
+    0.05955,
+    -0.22124
+   ]
+  },
+  "frame_rail_nut_right_middle": {
+   "label": "Frame rail nut right middle",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.04553,
+    0.01843,
+    -0.22124
+   ]
+  },
+  "frame_rail_nut_right_lower": {
+   "label": "Frame rail nut right lower",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.04553,
+    -0.02255,
+    -0.22124
+   ]
+  },
+  "frame_rail_nut_left_upper": {
+   "label": "Frame rail nut left upper",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.04553,
+    0.05955,
+    -0.22124
+   ]
+  },
+  "frame_rail_nut_left_middle": {
+   "label": "Frame rail nut left middle",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.04553,
+    0.01843,
+    -0.22124
+   ]
+  },
+  "frame_rail_nut_left_lower": {
+   "label": "Frame rail nut left lower",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.04553,
+    -0.02255,
+    -0.22124
+   ]
+  },
+  "frame_thrust_nut_1": {
+   "label": "Frame thrust nut 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.01391,
+    0.03123,
+    -0.25568
+   ]
+  },
+  "frame_thrust_nut_2": {
+   "label": "Frame thrust nut 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.01392,
+    0.03123,
+    -0.25568
+   ]
+  },
+  "frame_thrust_nut_3": {
+   "label": "Frame thrust nut 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.01392,
+    0.0034,
+    -0.25568
+   ]
+  },
+  "frame_thrust_nut_4": {
+   "label": "Frame thrust nut 4",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.01391,
+    0.0034,
+    -0.25568
+   ]
+  },
+  "wing_tab_nut_left_1": {
+   "label": "Wing tab nut left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.11865,
+    -0.01883,
+    -0.13646
+   ]
+  },
+  "wing_tab_nut_left_2": {
+   "label": "Wing tab nut left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    -0.11865,
+    -0.02096,
+    -0.03909
+   ]
+  },
+  "wing_tab_nut_right_1": {
+   "label": "Wing tab nut right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.11865,
+    -0.01883,
+    -0.13646
+   ]
+  },
+  "wing_tab_nut_right_2": {
+   "label": "Wing tab nut right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "nut",
+   "item": "M3 hex nut",
+   "material": null,
+   "massG": 0.39,
+   "explode": [
+    0.11865,
+    -0.02096,
+    -0.03909
+   ]
+  },
+  "gear_top_screw_left_1": {
+   "label": "Gear top screw left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 30 countersunk (flat head) screw",
+   "material": null,
+   "massG": 1.49,
+   "explode": [
+    -0.10605,
+    -0.02121,
+    -0.15203
+   ]
+  },
+  "gear_top_screw_left_2": {
+   "label": "Gear top screw left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 30 countersunk (flat head) screw",
+   "material": null,
+   "massG": 1.49,
+   "explode": [
+    -0.10605,
+    -0.02601,
+    -0.00983
+   ]
+  },
+  "gear_top_screw_left_3": {
+   "label": "Gear top screw left 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 30 countersunk (flat head) screw",
+   "material": null,
+   "massG": 1.49,
+   "explode": [
+    -0.10605,
+    -0.02061,
+    -0.10073
+   ]
+  },
+  "gear_top_screw_right_1": {
+   "label": "Gear top screw right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 30 countersunk (flat head) screw",
+   "material": null,
+   "massG": 1.49,
+   "explode": [
+    0.10605,
+    -0.02121,
+    -0.15203
+   ]
+  },
+  "gear_top_screw_right_2": {
+   "label": "Gear top screw right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 30 countersunk (flat head) screw",
+   "material": null,
+   "massG": 1.49,
+   "explode": [
+    0.10605,
+    -0.02601,
+    -0.00983
+   ]
+  },
+  "gear_top_screw_right_3": {
+   "label": "Gear top screw right 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 30 countersunk (flat head) screw",
+   "material": null,
+   "massG": 1.49,
+   "explode": [
+    0.10605,
+    -0.02061,
+    -0.10073
+   ]
+  },
+  "gear_pant_screw_left": {
+   "label": "Gear pant screw left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 12 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.27,
+   "explode": [
+    -0.1067,
+    -0.09785,
+    -0.12542
+   ]
+  },
+  "gear_pant_screw_left_2": {
+   "label": "Gear pant screw left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 12 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.27,
+   "explode": [
+    -0.10528,
+    -0.07724,
+    -0.1422
+   ]
+  },
+  "gear_pant_screw_left_3": {
+   "label": "Gear pant screw left 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 12 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.27,
+   "explode": [
+    -0.10761,
+    -0.10118,
+    -0.11151
+   ]
+  },
+  "gear_pant_screw_right": {
+   "label": "Gear pant screw right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 12 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.27,
+   "explode": [
+    0.1067,
+    -0.09785,
+    -0.12542
+   ]
+  },
+  "gear_pant_screw_right_2": {
+   "label": "Gear pant screw right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 12 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.27,
+   "explode": [
+    0.10528,
+    -0.07724,
+    -0.1422
+   ]
+  },
+  "gear_pant_screw_right_3": {
+   "label": "Gear pant screw right 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 12 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.27,
+   "explode": [
+    0.10761,
+    -0.10118,
+    -0.11151
+   ]
+  },
+  "gear_sleeve_screw_left_1": {
+   "label": "Gear sleeve screw left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.19,
+   "explode": [
+    -0.10533,
+    -0.03569,
+    -0.11577
+   ]
+  },
+  "gear_sleeve_screw_left_2": {
+   "label": "Gear sleeve screw left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.19,
+   "explode": [
+    -0.10702,
+    -0.03569,
+    -0.06627
+   ]
+  },
+  "gear_sleeve_screw_right_1": {
+   "label": "Gear sleeve screw right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.19,
+   "explode": [
+    0.10533,
+    -0.03569,
+    -0.11577
+   ]
+  },
+  "gear_sleeve_screw_right_2": {
+   "label": "Gear sleeve screw right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 countersunk self-tapping screw",
+   "material": null,
+   "massG": 0.19,
+   "explode": [
+    0.10702,
+    -0.03569,
+    -0.06627
+   ]
+  },
+  "gear_half_screw_left_1": {
+   "label": "Gear half screw left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 10 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.61,
+   "explode": [
+    -0.10939,
+    -0.0919,
+    -0.13387
+   ]
+  },
+  "gear_half_screw_left_2": {
+   "label": "Gear half screw left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 10 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.61,
+   "explode": [
+    -0.10939,
+    -0.06122,
+    -0.13837
+   ]
+  },
+  "gear_half_screw_left_3": {
+   "label": "Gear half screw left 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 10 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.61,
+   "explode": [
+    -0.10939,
+    -0.0469,
+    -0.11996
+   ]
+  },
+  "gear_half_screw_right_1": {
+   "label": "Gear half screw right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 10 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.61,
+   "explode": [
+    0.10939,
+    -0.0919,
+    -0.13387
+   ]
+  },
+  "gear_half_screw_right_2": {
+   "label": "Gear half screw right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 10 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.61,
+   "explode": [
+    0.10939,
+    -0.06122,
+    -0.13837
+   ]
+  },
+  "gear_half_screw_right_3": {
+   "label": "Gear half screw right 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 10 countersunk (flat head) screw",
+   "material": null,
+   "massG": 0.61,
+   "explode": [
+    0.10939,
+    -0.0469,
+    -0.11996
+   ]
+  },
+  "gear_axle_post_left": {
+   "label": "Gear axle post left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 45 binding post (barrel)",
+   "material": null,
+   "massG": 5.06,
+   "explode": [
+    -0.10816,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_axle_post_right": {
+   "label": "Gear axle post right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 45 binding post (barrel)",
+   "material": null,
+   "massG": 5.06,
+   "explode": [
+    0.10816,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_axle_post_screw_left": {
+   "label": "Gear axle post screw left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 6 binding post screw",
+   "material": null,
+   "massG": 0.82,
+   "explode": [
+    -0.12091,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_axle_post_screw_right": {
+   "label": "Gear axle post screw right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 6 binding post screw",
+   "material": null,
+   "massG": 0.82,
+   "explode": [
+    0.12091,
+    -0.14261,
+    -0.15635
+   ]
+  },
+  "gear_fork_screw_right": {
+   "label": "Gear fork screw right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 socket head cap screw",
+   "material": null,
+   "massG": 1.03,
+   "explode": [
+    0.10533,
+    -0.04611,
+    -0.12685
+   ]
+  },
+  "gear_fork_screw_left": {
+   "label": "Gear fork screw left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 12 socket head cap screw",
+   "material": null,
+   "massG": 1.03,
+   "explode": [
+    -0.10533,
+    -0.04611,
+    -0.12685
+   ]
+  },
+  "aileron_tray_screw_left_1": {
+   "label": "Aileron tray screw left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    -0.21931,
+    -0.02273,
+    -0.09014
+   ]
+  },
+  "aileron_tray_screw_left_2": {
+   "label": "Aileron tray screw left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    -0.23051,
+    -0.02196,
+    -0.09014
+   ]
+  },
+  "aileron_tray_screw_left_3": {
+   "label": "Aileron tray screw left 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    -0.24166,
+    -0.0212,
+    -0.09014
+   ]
+  },
+  "aileron_tray_screw_left_4": {
+   "label": "Aileron tray screw left 4",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    -0.21931,
+    -0.02172,
+    -0.06046
+   ]
+  },
+  "aileron_tray_screw_right_1": {
+   "label": "Aileron tray screw right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    0.21931,
+    -0.02273,
+    -0.09014
+   ]
+  },
+  "aileron_tray_screw_right_2": {
+   "label": "Aileron tray screw right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    0.23051,
+    -0.02196,
+    -0.09014
+   ]
+  },
+  "aileron_tray_screw_right_3": {
+   "label": "Aileron tray screw right 3",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    0.24166,
+    -0.0212,
+    -0.09014
+   ]
+  },
+  "aileron_tray_screw_right_4": {
+   "label": "Aileron tray screw right 4",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    0.21931,
+    -0.02172,
+    -0.06046
+   ]
+  },
+  "aileron_tray_screw_left_5": {
+   "label": "Aileron tray screw left 5",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    -0.23051,
+    -0.02095,
+    -0.06046
+   ]
+  },
+  "aileron_tray_screw_left_6": {
+   "label": "Aileron tray screw left 6",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    -0.24166,
+    -0.02018,
+    -0.06046
+   ]
+  },
+  "aileron_tray_screw_right_5": {
+   "label": "Aileron tray screw right 5",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    0.23051,
+    -0.02095,
+    -0.06046
+   ]
+  },
+  "aileron_tray_screw_right_6": {
+   "label": "Aileron tray screw right 6",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M2 x 8 pan head self-tapping screw",
+   "material": null,
+   "massG": 0.25,
+   "explode": [
+    0.24166,
+    -0.02018,
+    -0.06046
+   ]
+  },
+  "wing_tab_screw_left_1": {
+   "label": "Wing tab screw left 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 20 socket head cap screw",
+   "material": null,
+   "massG": 1.39,
+   "explode": [
+    -0.11865,
+    -0.02479,
+    -0.13646
+   ]
+  },
+  "wing_tab_screw_left_2": {
+   "label": "Wing tab screw left 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 20 socket head cap screw",
+   "material": null,
+   "massG": 1.39,
+   "explode": [
+    -0.11865,
+    -0.02495,
+    -0.03909
+   ]
+  },
+  "wing_tab_screw_right_1": {
+   "label": "Wing tab screw right 1",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 20 socket head cap screw",
+   "material": null,
+   "massG": 1.39,
+   "explode": [
+    0.11865,
+    -0.02479,
+    -0.13646
+   ]
+  },
+  "wing_tab_screw_right_2": {
+   "label": "Wing tab screw right 2",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "screw",
+   "item": "M3 x 20 socket head cap screw",
+   "material": null,
+   "massG": 1.39,
+   "explode": [
+    0.11865,
+    -0.02495,
+    -0.03909
+   ]
+  },
+  "hatch_latch_spring": {
+   "label": "Compression spring 5 x 0.4 x 25",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "spring",
+   "item": "Compression spring 5 x 0.4 x 25",
+   "material": null,
+   "massG": 0.2,
+   "explode": [
+    0.0,
+    0.10344,
+    -0.14252
+   ]
+  },
+  "gear_spring_left": {
+   "label": "Gear spring left",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "spring",
+   "item": "Compression spring 8 x 1.2 x 25 (Qrity)",
+   "material": null,
+   "massG": 2.01,
+   "explode": [
+    -0.10867,
+    -0.03447,
+    -0.12344
+   ]
+  },
+  "gear_spring_right": {
+   "label": "Gear spring right",
+   "kind": "hardware",
+   "group": "hardware",
+   "type": "spring",
+   "item": "Compression spring 8 x 1.2 x 25 (Qrity)",
+   "material": null,
+   "massG": 2.01,
+   "explode": [
+    0.10867,
+    -0.03447,
+    -0.12344
+   ]
+  }
+ },
+ "explodeGain": 0.6,
+ "frame": "glTF: metres, y up, nose along -z, right wing along +x; explode = offset at full explode"
+}
