@@ -1,20 +1,23 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>GeeBee R2 flight simulator</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="robots" content="noindex" />
+    <title>GeeBee R2 in ForgeFlight</title>
+    <link rel="canonical" href="https://layer-forge-labs.github.io/forge-flight/?aircraft=geebee" />
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #14181d; color: #e8ebee; font: 16px/1.5 system-ui, sans-serif }
+      a { color: inherit }
+    </style>
+    <!-- The GeeBee's own simulator was here. Links to it still work: they open ForgeFlight with the GeeBee chosen. -->
     <script>
-      // Opened without the / at its end (…/fly), the page would look for its own files one folder up
-      if (!/(\/|\.html)$/.test(location.pathname)) document.head.appendChild(Object.assign(document.createElement('base'), { href: location.pathname + '/' }))
+      const size = new URLSearchParams(location.search).get('size')
+      location.replace('https://layer-forge-labs.github.io/forge-flight/?aircraft=geebee' + (size ? '&size=' + encodeURIComponent(size) : ''))
     </script>
-    <script type="module" crossorigin src="./assets/fly-yS-lkbA3.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/fly-cMaEB9FQ.css">
+    <noscript><meta http-equiv="refresh" content="0; url=https://layer-forge-labs.github.io/forge-flight/?aircraft=geebee" /></noscript>
   </head>
   <body>
-    <div id="root"></div>
-    <script>
-      if (location.protocol === 'file:') document.getElementById('root').textContent = 'The simulator runs from a web address, not from a folder. README.txt beside this page says how to put it online or try it on this computer.'
-    </script>
+    <p><a href="https://layer-forge-labs.github.io/forge-flight/?aircraft=geebee">Open the GeeBee R2 in ForgeFlight</a></p>
   </body>
 </html>
