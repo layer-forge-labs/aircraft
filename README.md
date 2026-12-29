@@ -7,3 +7,4 @@
 | [`super-hotts-1600`](super-hotts-1600/) | Super Hots 1600 | 1600 mm |
 | [`geebee`](geebee/) | GeeBee R2 | 1100 and 1500 mm |
 | [`dag-autogyro`](dag-autogyro/) | DAG Autogyro | 1867 mm rotor |
+| [`pitcairn-pca-2`](pitcairn-pca-2/) | Pitcairn PCA-2 autogyro | 1867 mm rotor |
