@@ -1,0 +1,2392 @@
+[
+{
+"id": "panel_01_center_top_C1",
+"qty": 1,
+"size": [
+176.8,
+196.1,
+14.0
+],
+"printer": "X2D or H2D",
+"g": 93,
+"files": [
+"panel_01_center_top_C1.3mf"
+],
+"group": "1_panel"
+},
+{
+"id": "panel_02_center_bottom_C2",
+"qty": 1,
+"size": [
+185.2,
+150.4,
+16.0
+],
+"printer": "X2D or H2D",
+"g": 113,
+"files": [
+"panel_02_center_bottom_C2.3mf"
+],
+"group": "1_panel"
+},
+{
+"id": "panel_03_left_G3X_L1",
+"qty": 1,
+"size": [
+291.3,
+258.2,
+14.0
+],
+"printer": "H2D",
+"g": 231,
+"files": [
+"panel_03_left_G3X_L1.3mf"
+],
+"group": "1_panel"
+},
+{
+"id": "panel_04_right_G3X_R1",
+"qty": 1,
+"size": [
+291.3,
+258.2,
+14.0
+],
+"printer": "H2D",
+"g": 233,
+"files": [
+"panel_04_right_G3X_R1.3mf"
+],
+"group": "1_panel"
+},
+{
+"id": "panel_05_left_switches_L2",
+"qty": 1,
+"size": [
+278.8,
+87.0,
+16.0
+],
+"printer": "H2D",
+"g": 132,
+"files": [
+"panel_05_left_switches_L2.3mf"
+],
+"group": "1_panel"
+},
+{
+"id": "panel_06_right_breakers_R2",
+"qty": 1,
+"size": [
+286.2,
+87.0,
+16.0
+],
+"printer": "H2D",
+"g": 140,
+"files": [
+"panel_06_right_breakers_R2.3mf"
+],
+"group": "1_panel"
+},
+{
+"id": "panel_07_far_left_L3",
+"qty": 1,
+"size": [
+111.3,
+286.2,
+14.0
+],
+"printer": "H2D",
+"g": 135,
+"files": [
+"panel_07_far_left_L3.3mf"
+],
+"group": "1_panel"
+},
+{
+"id": "panel_08_far_right_R3",
+"qty": 1,
+"size": [
+117.6,
+286.2,
+16.0
+],
+"printer": "H2D",
+"g": 132,
+"files": [
+"panel_08_far_right_R3.3mf"
+],
+"group": "1_panel"
+},
+{
+"id": "label_pitot",
+"qty": 1,
+"size": [
+18.7,
+28.2,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 0,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_start_key",
+"qty": 1,
+"size": [
+28.3,
+37.9,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_jacks_left",
+"qty": 1,
+"size": [
+19.7,
+72.6,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_start_power",
+"qty": 1,
+"size": [
+19.1,
+44.2,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_batt_lanes_pumps_master",
+"qty": 1,
+"size": [
+117.1,
+59.2,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 7,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_dimmers",
+"qty": 1,
+"size": [
+65.4,
+41.7,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_switches_1",
+"qty": 1,
+"size": [
+37.0,
+44.0,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_switches_2",
+"qty": 1,
+"size": [
+92.4,
+44.0,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_trim",
+"qty": 1,
+"size": [
+22.1,
+27.3,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_toga",
+"qty": 1,
+"size": [
+23.9,
+30.5,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_master_bus_1",
+"qty": 1,
+"size": [
+78.7,
+29.6,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_master_bus_2",
+"qty": 1,
+"size": [
+125.2,
+30.8,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 4,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_avionics_bus_1",
+"qty": 1,
+"size": [
+98.9,
+34.3,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_avionics_bus_2",
+"qty": 1,
+"size": [
+83.0,
+34.3,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_jacks_right",
+"qty": 1,
+"size": [
+19.7,
+72.6,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_placard_aerobatic",
+"qty": 1,
+"size": [
+79.1,
+19.1,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"LABELS_0.2_nozzle_2.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_placard_lsa",
+"qty": 1,
+"size": [
+130.1,
+20.1,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_placard_imc",
+"qty": 1,
+"size": [
+79.1,
+13.1,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"LABELS_0.2_nozzle_2.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_placard_belt",
+"qty": 1,
+"size": [
+38.1,
+15.1,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"LABELS_0.2_nozzle_2.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "label_registration",
+"qty": 1,
+"size": [
+73.7,
+21.7,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"LABELS_0.2_nozzle_1.3mf"
+],
+"group": "1b_labels"
+},
+{
+"id": "bezel_G3X_left",
+"qty": 1,
+"size": [
+275.6,
+198.6,
+8.0
+],
+"printer": "H2D",
+"g": 83,
+"files": [
+"avionics_bezels_G3X_charcoal_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "bezel_G3X_right",
+"qty": 1,
+"size": [
+275.6,
+198.6,
+8.0
+],
+"printer": "H2D",
+"g": 83,
+"files": [
+"avionics_bezels_G3X_charcoal_2.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "bezel_GMC507",
+"qty": 1,
+"size": [
+158.8,
+53.3,
+10.9
+],
+"printer": "X2D or H2D",
+"g": 30,
+"files": [
+"avionics_bezels_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "bezel_GMA245",
+"qty": 1,
+"size": [
+160.0,
+33.0,
+10.9
+],
+"printer": "X2D or H2D",
+"g": 17,
+"files": [
+"avionics_bezels_2.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "bezel_GTN650Xi",
+"qty": 1,
+"size": [
+158.8,
+67.3,
+9.1
+],
+"printer": "X2D or H2D",
+"g": 26,
+"files": [
+"avionics_bezels_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "bezel_G5",
+"qty": 1,
+"size": [
+86.9,
+91.4,
+9.1
+],
+"printer": "X2D or H2D",
+"g": 24,
+"files": [
+"avionics_bezels_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_G3X_left_NRST",
+"qty": 1,
+"size": [
+12.8,
+8.7,
+8.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_G3X_left_DTO",
+"qty": 1,
+"size": [
+12.8,
+8.7,
+8.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_G3X_left_MENU",
+"qty": 1,
+"size": [
+12.8,
+8.7,
+8.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_G3X_left_BACK",
+"qty": 1,
+"size": [
+12.8,
+8.7,
+8.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_G3X_right_NRST",
+"qty": 1,
+"size": [
+12.8,
+8.7,
+8.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_G3X_right_DTO",
+"qty": 1,
+"size": [
+12.8,
+8.7,
+8.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_G3X_right_MENU",
+"qty": 1,
+"size": [
+12.8,
+8.7,
+8.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_G3X_right_BACK",
+"qty": 1,
+"size": [
+12.8,
+8.7,
+8.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_APR",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf",
+"00_TEST_print_first_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_NAV",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_TRK",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_HDG",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_AP",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_FD",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_LVL",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_YD",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_IAS",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_VNAV",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_VS",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMC_ALT",
+"qty": 1,
+"size": [
+15.0,
+12.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_PLAY",
+"qty": 1,
+"size": [
+12.0,
+6.2,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 0,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_COM1",
+"qty": 1,
+"size": [
+11.7,
+10.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_COM2",
+"qty": 1,
+"size": [
+11.7,
+10.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_NAV1",
+"qty": 1,
+"size": [
+11.7,
+10.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_NAV2",
+"qty": 1,
+"size": [
+11.7,
+10.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_MUSIC",
+"qty": 1,
+"size": [
+11.7,
+10.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_RADIO_MUTE",
+"qty": 1,
+"size": [
+11.7,
+10.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_ICS_MUTE",
+"qty": 1,
+"size": [
+11.7,
+10.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_AUX",
+"qty": 1,
+"size": [
+11.7,
+10.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_COM1_MIC",
+"qty": 1,
+"size": [
+11.7,
+16.3,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_COM2_MIC",
+"qty": 1,
+"size": [
+11.7,
+16.3,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_SPKR",
+"qty": 1,
+"size": [
+11.7,
+16.3,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_TEL_PAIR",
+"qty": 1,
+"size": [
+11.7,
+16.3,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_SEL",
+"qty": 1,
+"size": [
+11.6,
+6.3,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 0,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_ICS_PILOT",
+"qty": 1,
+"size": [
+17.9,
+6.4,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GMA_ICS_CREW",
+"qty": 1,
+"size": [
+17.9,
+6.4,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GTN_HOME",
+"qty": 1,
+"size": [
+9.9,
+8.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 0,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_GTN_DTO",
+"qty": 1,
+"size": [
+9.9,
+8.0,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 0,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "btn_G5_PWR",
+"qty": 1,
+"size": [
+11.1,
+11.1,
+6.5
+],
+"printer": "X2D or H2D",
+"g": 0,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_GMC_HDG",
+"qty": 1,
+"size": [
+17.2,
+17.2,
+23.4
+],
+"printer": "X2D or H2D",
+"g": 5,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_GMC_ALT",
+"qty": 1,
+"size": [
+17.4,
+17.4,
+23.4
+],
+"printer": "X2D or H2D",
+"g": 5,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_GMA_pilot_outer",
+"qty": 1,
+"size": [
+15.7,
+15.7,
+14.4
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_GMA_pilot_inner",
+"qty": 1,
+"size": [
+11.1,
+11.1,
+14.9
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_GMA_copilot_outer",
+"qty": 1,
+"size": [
+15.7,
+15.7,
+14.4
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_GMA_copilot_inner",
+"qty": 1,
+"size": [
+11.1,
+11.1,
+14.9
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_GTN_outer",
+"qty": 1,
+"size": [
+15.4,
+15.4,
+14.4
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_GTN_inner",
+"qty": 1,
+"size": [
+10.8,
+10.8,
+15.7
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_GTN_volume",
+"qty": 1,
+"size": [
+10.8,
+10.8,
+16.6
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_G3X_left_L_outer",
+"qty": 1,
+"size": [
+17.4,
+17.4,
+17.0
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_G3X_left_L_inner",
+"qty": 1,
+"size": [
+11.2,
+11.2,
+14.1
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_G3X_left_R_outer",
+"qty": 1,
+"size": [
+17.4,
+17.4,
+17.0
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_G3X_left_R_inner",
+"qty": 1,
+"size": [
+11.2,
+11.2,
+14.1
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_G3X_right_L_outer",
+"qty": 1,
+"size": [
+17.4,
+17.4,
+17.0
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_G3X_right_L_inner",
+"qty": 1,
+"size": [
+11.2,
+11.2,
+14.1
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_G3X_right_R_outer",
+"qty": 1,
+"size": [
+17.4,
+17.4,
+17.0
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_G3X_right_R_inner",
+"qty": 1,
+"size": [
+11.2,
+11.2,
+14.1
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_G5",
+"qty": 1,
+"size": [
+11.1,
+11.1,
+19.6
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_DIM_PANEL",
+"qty": 1,
+"size": [
+20.0,
+20.0,
+17.4
+],
+"printer": "X2D or H2D",
+"g": 6,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "knob_DIM_INST",
+"qty": 1,
+"size": [
+20.0,
+20.0,
+17.4
+],
+"printer": "X2D or H2D",
+"g": 6,
+"files": [
+"avionics_buttons_knobs_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "g3x_card_x2",
+"qty": 2,
+"size": [
+27.0,
+2.1,
+5.6
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "wheel_GMC",
+"qty": 1,
+"size": [
+28.5,
+28.5,
+5.6
+],
+"printer": "X2D or H2D",
+"g": 4,
+"files": [
+"avionics_inside_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "wheel_gear",
+"qty": 1,
+"size": [
+20.7,
+20.7,
+6.2
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"avionics_inside_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "wheel_bracket",
+"qty": 1,
+"size": [
+20.5,
+36.0,
+32.9
+],
+"printer": "X2D or H2D",
+"g": 6,
+"files": [
+"avionics_inside_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "cradle_GTN_screen",
+"qty": 1,
+"size": [
+154.0,
+68.6,
+5.0
+],
+"printer": "X2D or H2D",
+"g": 21,
+"files": [
+"avionics_inside_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "cable_hook_x8",
+"qty": 8,
+"size": [
+47.4,
+34.0,
+16.0
+],
+"printer": "X2D or H2D",
+"g": 40,
+"files": [
+"stand_mount_1.3mf",
+"stand_mount_2.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "rail_wire_clip_x6",
+"qty": 6,
+"size": [
+12.0,
+9.0,
+4.1
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"stand_mount_1.3mf",
+"stand_mount_2.3mf",
+"stand_mount_3.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "breaker_button_x24",
+"qty": 24,
+"size": [
+9.0,
+9.0,
+12.1
+],
+"printer": "X2D or H2D",
+"g": 13,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "breaker_collar_x24",
+"qty": 24,
+"size": [
+10.2,
+10.2,
+4.1
+],
+"printer": "X2D or H2D",
+"g": 2,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "rocker_frame_x8",
+"qty": 8,
+"size": [
+11.6,
+18.4,
+2.2
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "flap_plate",
+"qty": 1,
+"size": [
+40.7,
+22.0,
+1.2
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "flap_handle",
+"qty": 1,
+"size": [
+9.5,
+9.5,
+18.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "toggle_tip_lane_x2",
+"qty": 2,
+"size": [
+6.4,
+6.4,
+10.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "toggle_tip_pump_x2",
+"qty": 2,
+"size": [
+6.4,
+6.4,
+10.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "elt_plate",
+"qty": 1,
+"size": [
+33.0,
+44.6,
+3.0
+],
+"printer": "X2D or H2D",
+"g": 5,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "vent_ring_x2",
+"qty": 2,
+"size": [
+49.0,
+49.0,
+21.0
+],
+"printer": "X2D or H2D",
+"g": 20,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "vent_ball_x2",
+"qty": 2,
+"size": [
+32.0,
+32.0,
+34.0
+],
+"printer": "X2D or H2D",
+"g": 23,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "vent_grip_x2",
+"qty": 2,
+"size": [
+35.0,
+35.0,
+12.5
+],
+"printer": "X2D or H2D",
+"g": 15,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "jack_front_x6",
+"qty": 6,
+"size": [
+15.6,
+15.6,
+3.2
+],
+"printer": "X2D or H2D",
+"g": 5,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "usb_front",
+"qty": 1,
+"size": [
+27.0,
+27.0,
+7.1
+],
+"printer": "X2D or H2D",
+"g": 4,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "yoke_plug",
+"qty": 1,
+"size": [
+32.0,
+32.0,
+7.0
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "bracket_top_left_inner",
+"qty": 1,
+"size": [
+55.7,
+30.0,
+35.0
+],
+"printer": "X2D or H2D",
+"g": 14,
+"files": [
+"stand_mount_2.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "bracket_top_right_inner",
+"qty": 1,
+"size": [
+55.7,
+30.0,
+35.0
+],
+"printer": "X2D or H2D",
+"g": 14,
+"files": [
+"stand_mount_2.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "bracket_top_left_outer",
+"qty": 1,
+"size": [
+55.7,
+30.0,
+35.0
+],
+"printer": "X2D or H2D",
+"g": 14,
+"files": [
+"stand_mount_2.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "bracket_top_right_outer",
+"qty": 1,
+"size": [
+55.7,
+30.0,
+35.0
+],
+"printer": "X2D or H2D",
+"g": 14,
+"files": [
+"stand_mount_2.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "bracket_low_left_inner",
+"qty": 1,
+"size": [
+55.7,
+57.0,
+35.0
+],
+"printer": "X2D or H2D",
+"g": 13,
+"files": [
+"stand_mount_1.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "bracket_low_right_inner",
+"qty": 1,
+"size": [
+55.7,
+57.0,
+35.0
+],
+"printer": "X2D or H2D",
+"g": 13,
+"files": [
+"stand_mount_2.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "bracket_low_left_outer",
+"qty": 1,
+"size": [
+55.7,
+57.0,
+35.0
+],
+"printer": "X2D or H2D",
+"g": 13,
+"files": [
+"stand_mount_1.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "bracket_low_right_outer",
+"qty": 1,
+"size": [
+55.7,
+57.0,
+35.0
+],
+"printer": "X2D or H2D",
+"g": 13,
+"files": [
+"stand_mount_2.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "deck_foot_x2",
+"qty": 2,
+"size": [
+92.0,
+143.0,
+86.5
+],
+"printer": "X2D or H2D",
+"g": 462,
+"files": [
+"stand_mount_1.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "rail_corner_x10",
+"qty": 10,
+"size": [
+30.0,
+21.0,
+20.0
+],
+"printer": "X2D or H2D",
+"g": 76,
+"files": [
+"stand_mount_2.3mf",
+"stand_mount_3.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "throttle_clamp_x2",
+"qty": 2,
+"size": [
+150.0,
+60.0,
+24.0
+],
+"printer": "X2D or H2D",
+"g": 422,
+"files": [
+"stand_mount_2.3mf"
+],
+"group": "4_mount"
+},
+{
+"id": "electronics_tray",
+"qty": 1,
+"size": [
+168.6,
+120.0,
+29.6
+],
+"printer": "X2D or H2D",
+"g": 77,
+"files": [
+"avionics_inside_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "mega_spacer_x6",
+"qty": 6,
+"size": [
+6.4,
+6.4,
+5.0
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_inside_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "dock_spacer_x2",
+"qty": 2,
+"size": [
+6.4,
+6.4,
+17.6
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"avionics_inside_1.3mf"
+],
+"group": "2_avionics"
+},
+{
+"id": "glare_shield_far_right",
+"qty": 1,
+"size": [
+165.9,
+143.3,
+114.5
+],
+"printer": "X2D or H2D",
+"g": 162,
+"files": [
+"glare_shield_X2D_1.3mf"
+],
+"group": "1d_glare"
+},
+{
+"id": "glare_shield_right",
+"qty": 1,
+"size": [
+219.3,
+45.2,
+114.5
+],
+"printer": "X2D or H2D",
+"g": 169,
+"files": [
+"glare_shield_H2D_1.3mf"
+],
+"group": "1d_glare"
+},
+{
+"id": "glare_shield_center",
+"qty": 1,
+"size": [
+176.8,
+17.0,
+114.5
+],
+"printer": "X2D or H2D",
+"g": 135,
+"files": [
+"glare_shield_X2D_1.3mf"
+],
+"group": "1d_glare"
+},
+{
+"id": "glare_shield_left",
+"qty": 1,
+"size": [
+219.3,
+45.2,
+114.5
+],
+"printer": "X2D or H2D",
+"g": 169,
+"files": [
+"glare_shield_H2D_1.3mf"
+],
+"group": "1d_glare"
+},
+{
+"id": "glare_shield_far_left",
+"qty": 1,
+"size": [
+165.8,
+143.3,
+114.5
+],
+"printer": "X2D or H2D",
+"g": 162,
+"files": [
+"glare_shield_X2D_2.3mf"
+],
+"group": "1d_glare"
+},
+{
+"id": "yoke_collar",
+"qty": 1,
+"size": [
+32.0,
+32.0,
+11.0
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_guide_ring",
+"qty": 1,
+"size": [
+54.0,
+45.4,
+13.0
+],
+"printer": "X2D or H2D",
+"g": 10,
+"files": [
+"yoke_parts_1.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_carriage",
+"qty": 1,
+"size": [
+210.0,
+181.5,
+53.0
+],
+"printer": "X2D or H2D",
+"g": 337,
+"files": [
+"yoke_parts_1.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_bearing_cap_x2",
+"qty": 2,
+"size": [
+70.0,
+29.9,
+30.0
+],
+"printer": "X2D or H2D",
+"g": 36,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_lever_upper",
+"qty": 1,
+"size": [
+46.0,
+22.6,
+15.6
+],
+"printer": "X2D or H2D",
+"g": 9,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_lever_lower",
+"qty": 1,
+"size": [
+46.0,
+59.6,
+15.6
+],
+"printer": "X2D or H2D",
+"g": 17,
+"files": [
+"yoke_parts_1.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_pinion",
+"qty": 1,
+"size": [
+62.0,
+62.0,
+20.7
+],
+"printer": "X2D or H2D",
+"g": 26,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_rack",
+"qty": 1,
+"size": [
+184.0,
+13.6,
+17.0
+],
+"printer": "X2D or H2D",
+"g": 33,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_pot_holder",
+"qty": 1,
+"size": [
+68.0,
+11.6,
+58.0
+],
+"printer": "X2D or H2D",
+"g": 13,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_tail_plug",
+"qty": 1,
+"size": [
+27.0,
+27.0,
+28.0
+],
+"printer": "X2D or H2D",
+"g": 10,
+"files": [
+"yoke_parts_1.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_hub_plug",
+"qty": 1,
+"size": [
+37.0,
+37.0,
+51.2
+],
+"printer": "X2D or H2D",
+"g": 16,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_end_plate_x2",
+"qty": 2,
+"size": [
+120.0,
+28.7,
+5.0
+],
+"printer": "X2D or H2D",
+"g": 42,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_stop_x2",
+"qty": 2,
+"size": [
+20.0,
+30.5,
+10.6
+],
+"printer": "X2D or H2D",
+"g": 8,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_deck_clip_x4",
+"qty": 4,
+"size": [
+50.0,
+36.0,
+20.0
+],
+"printer": "X2D or H2D",
+"g": 64,
+"files": [
+"yoke_parts_2.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_usb_tray",
+"qty": 1,
+"size": [
+68.0,
+40.0,
+12.0
+],
+"printer": "X2D or H2D",
+"g": 15,
+"files": [
+"yoke_parts_1.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_wheel_front",
+"qty": 1,
+"size": [
+272.3,
+159.6,
+18.0
+],
+"printer": "H2D",
+"g": 317,
+"files": [
+"yoke_wheel_front.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "yoke_wheel_back",
+"qty": 1,
+"size": [
+272.4,
+159.7,
+19.0
+],
+"printer": "H2D",
+"g": 408,
+"files": [
+"yoke_wheel_back.3mf"
+],
+"group": "6_yoke"
+},
+{
+"id": "test_pocket",
+"qty": 1,
+"size": [
+40.0,
+56.0,
+4.0
+],
+"printer": "X2D or H2D",
+"g": 10,
+"files": [
+"00_TEST_print_first_1.3mf"
+],
+"group": "1c_test"
+},
+{
+"id": "test_label",
+"qty": 1,
+"size": [
+23.7,
+43.7,
+0.8
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"00_TEST_print_first_1.3mf"
+],
+"group": "1c_test"
+},
+{
+"id": "throttle_console",
+"qty": 1,
+"size": [
+85.0,
+230.0,
+266.0
+],
+"printer": "H2D",
+"g": 876,
+"files": [
+"throttle_console.3mf"
+],
+"group": "5_throttle"
+},
+{
+"id": "throttle_floor",
+"qty": 1,
+"size": [
+76.2,
+221.2,
+4.0
+],
+"printer": "X2D or H2D",
+"g": 84,
+"files": [
+"throttle_parts_H2D_1.3mf"
+],
+"group": "5_throttle"
+},
+{
+"id": "throttle_lever",
+"qty": 1,
+"size": [
+78.0,
+280.0,
+26.0
+],
+"printer": "H2D",
+"g": 116,
+"files": [
+"throttle_parts_H2D_1.3mf"
+],
+"group": "5_throttle"
+},
+{
+"id": "throttle_handle",
+"qty": 1,
+"size": [
+22.8,
+25.4,
+88.0
+],
+"printer": "X2D or H2D",
+"g": 45,
+"files": [
+"throttle_parts_H2D_1.3mf"
+],
+"group": "5_throttle"
+},
+{
+"id": "throttle_pinion",
+"qty": 1,
+"size": [
+16.9,
+17.0,
+16.0
+],
+"printer": "X2D or H2D",
+"g": 3,
+"files": [
+"throttle_parts_H2D_1.3mf"
+],
+"group": "5_throttle"
+},
+{
+"id": "throttle_pot_bracket",
+"qty": 1,
+"size": [
+33.3,
+44.0,
+30.0
+],
+"printer": "X2D or H2D",
+"g": 20,
+"files": [
+"throttle_parts_H2D_1.3mf"
+],
+"group": "5_throttle"
+},
+{
+"id": "throttle_slot_plate",
+"qty": 1,
+"size": [
+31.0,
+157.0,
+1.4
+],
+"printer": "X2D or H2D",
+"g": 4,
+"files": [
+"throttle_parts_H2D_1.3mf"
+],
+"group": "5_throttle"
+}
+]
