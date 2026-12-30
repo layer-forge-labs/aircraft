@@ -93,12 +93,12 @@
 "id": "panel_07_far_left_L3",
 "qty": 1,
 "size": [
-111.3,
-294.4,
+112.2,
+294.3,
 14.0
 ],
 "printer": "H2D",
-"g": 140,
+"g": 150,
 "files": [
 "panel_07_far_left_L3.3mf"
 ],
@@ -108,12 +108,12 @@
 "id": "panel_08_far_right_R3",
 "qty": 1,
 "size": [
-117.6,
-294.4,
+118.5,
+294.3,
 16.0
 ],
 "printer": "H2D",
-"g": 138,
+"g": 148,
 "files": [
 "panel_08_far_right_R3.3mf"
 ],
@@ -1945,11 +1945,11 @@
 "qty": 1,
 "size": [
 178.4,
-142.3,
+130.2,
 120.6
 ],
 "printer": "X2D or H2D",
-"g": 288,
+"g": 252,
 "files": [
 "glare_shield_X2D_1.3mf"
 ],
@@ -1960,7 +1960,7 @@
 "qty": 1,
 "size": [
 219.3,
-42.7,
+42.6,
 120.6
 ],
 "printer": "X2D or H2D",
@@ -1990,7 +1990,7 @@
 "qty": 1,
 "size": [
 219.3,
-42.7,
+42.6,
 120.6
 ],
 "printer": "X2D or H2D",
@@ -2005,11 +2005,11 @@
 "qty": 1,
 "size": [
 178.3,
-142.3,
+130.2,
 120.6
 ],
 "printer": "X2D or H2D",
-"g": 289,
+"g": 253,
 "files": [
 "glare_shield_X2D_2.3mf"
 ],

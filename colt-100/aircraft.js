@@ -16,7 +16,7 @@ function startAircraft() {
   scene.add(sun);
   orbit.minDistance = 1;
   orbit.maxDistance = 40;
-  const eye = new THREE.Vector3(0.262, 0.326, -0.219); // pilot's eye, left seat
+  const eye = new THREE.Vector3(0.262, 0.326, -0.219); // eye of the person in the left seat; the right seat mirrors it
   let inside = false, yaw = 0, pitch = -0.16, touched = false, dirty = true;
   const redraw = () => { dirty = true; };
   orbit.addEventListener('change', redraw);
@@ -39,17 +39,23 @@ function startAircraft() {
   };
   const sizes = new ResizeObserver(frame);
   sizes.observe(view);
-  const setView = v => {
+  const setView = (v, right = false) => {
     inside = v;
+    eye.x = right ? -0.262 : 0.262;
     orbit.enabled = !v;
     touched = false;
     yaw = 0; pitch = -0.16;
     $('a-out').setAttribute('aria-pressed', !v);
-    $('a-in').setAttribute('aria-pressed', v);
+    $('a-in').setAttribute('aria-pressed', v && !right);
+    $('a-right').setAttribute('aria-pressed', v && right);
+    $('a-sit').textContent = v ? 'Go back outside' : 'Sit inside the cockpit';
+    $('aircraft-info').replaceChildren(Object.assign(document.createElement('h2'), {textContent: v ? (right ? 'Right seat' : 'Left seat') : 'Tap any part'}), Object.assign(document.createElement('p'), {className: 'soft', textContent: v ? 'Drag to look around, scroll or pinch to zoom. Tap a part for its name.' : 'The Colt 100 as it flies in Microsoft Flight Simulator 2024. Drag to turn, scroll or pinch to zoom.'}));
     frame();
   };
   $('a-out').onclick = () => setView(false);
   $('a-in').onclick = () => setView(true);
+  $('a-right').onclick = () => setView(true, true);
+  $('a-sit').onclick = () => setView(!inside);
 
   const zoom = step => {
     if (inside) { camera.fov = Math.min(85, Math.max(12, camera.fov * step)); camera.updateProjectionMatrix(); }
@@ -142,7 +148,7 @@ function startAircraft() {
   };
 
   const got = [0, 0];
-  const load = (name, i) => loadModel('aircraft/' + name, n => { got[i] = n; progress('aircraft', (got[0] + got[1]) / 12051648, got[0] + got[1]); });
+  const load = (name, i) => loadModel('aircraft/' + name, n => { got[i] = n; progress('aircraft', (got[0] + got[1]) / 12109184, got[0] + got[1]); });
   Promise.all(['outside.glb', 'cockpit.glb'].map(load)).then(models => {
     for (const {scene: model, animations, parser} of models) {
       for (const [o, ref] of parser.associations) if (ref && ref.nodes !== undefined && o.isObject3D) o.userData.part = parser.json.nodes[ref.nodes].name;

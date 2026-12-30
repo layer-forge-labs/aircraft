@@ -41,7 +41,7 @@ R.domElement.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-dow
 for(const b of $('panel-cams').children)b.onclick=()=>look(b.dataset.c);
 $('th').oninput=throttle;$('ex').oninput=apart;$('yk').oninput=$('yr').oninput=turn;$('wires').onchange=apart;$('bought').onchange=$('frame').onchange=show;$('pick').onchange=e=>select(e.target.value||null);
 const J=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u+' '+r.status);return r.json()});
-Promise.all([J('panel/nodes.json'),J('panel/parts.json'),J('panel/cables.json'),loadModel('panel/panel.glb',n=>progress('panel',n/17800544,n))]).then(([N,P,C,g])=>{Object.assign(OTHER,C);
+Promise.all([J('panel/nodes.json'),J('panel/parts.json'),J('panel/cables.json'),loadModel('panel/panel.glb',n=>progress('panel',n/17818204,n))]).then(([N,P,C,g])=>{Object.assign(OTHER,C);
  for(const p of P)parts[p.id]=p;
  const GR={'1_panel':'Panel','1b_labels':'Label plates','1d_glare':'Glare shield','1c_test':'Print this first','2_avionics':'Avionics','3_switches':'Switches','4_mount':'Rails and stand mount','6_yoke':'Yoke','5_throttle':'Throttle'};
  for(const k in GR){const o=document.createElement('optgroup');o.label=GR[k];for(const p of P.filter(p=>p.group===k)){const x=el('option',nice(p.id));x.value=p.id;o.append(x)}$('pick').append(o)}
