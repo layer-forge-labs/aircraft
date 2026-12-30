@@ -19,11 +19,11 @@
 "qty": 1,
 "size": [
 185.2,
-150.4,
+158.6,
 16.0
 ],
 "printer": "X2D or H2D",
-"g": 113,
+"g": 120,
 "files": [
 "panel_02_center_bottom_C2.3mf"
 ],
@@ -64,11 +64,11 @@
 "qty": 1,
 "size": [
 278.8,
-87.0,
+95.2,
 16.0
 ],
 "printer": "H2D",
-"g": 132,
+"g": 144,
 "files": [
 "panel_05_left_switches_L2.3mf"
 ],
@@ -79,11 +79,11 @@
 "qty": 1,
 "size": [
 286.2,
-87.0,
+95.2,
 16.0
 ],
 "printer": "H2D",
-"g": 140,
+"g": 152,
 "files": [
 "panel_06_right_breakers_R2.3mf"
 ],
@@ -94,11 +94,11 @@
 "qty": 1,
 "size": [
 111.3,
-286.2,
+294.4,
 14.0
 ],
 "printer": "H2D",
-"g": 135,
+"g": 140,
 "files": [
 "panel_07_far_left_L3.3mf"
 ],
@@ -109,11 +109,11 @@
 "qty": 1,
 "size": [
 117.6,
-286.2,
+294.4,
 16.0
 ],
 "printer": "H2D",
-"g": 132,
+"g": 138,
 "files": [
 "panel_08_far_right_R3.3mf"
 ],
@@ -304,7 +304,7 @@
 "qty": 1,
 "size": [
 98.9,
-34.3,
+32.2,
 0.8
 ],
 "printer": "X2D or H2D",
@@ -318,8 +318,8 @@
 "id": "label_avionics_bus_2",
 "qty": 1,
 "size": [
-83.0,
-34.3,
+96.1,
+32.2,
 0.8
 ],
 "printer": "X2D or H2D",
@@ -334,7 +334,7 @@
 "qty": 1,
 "size": [
 19.7,
-72.6,
+46.5,
 0.8
 ],
 "printer": "X2D or H2D",
@@ -1552,12 +1552,12 @@
 "id": "flap_plate",
 "qty": 1,
 "size": [
-40.7,
-22.0,
+44.0,
+25.5,
 1.2
 ],
 "printer": "X2D or H2D",
-"g": 1,
+"g": 2,
 "files": [
 "switch_parts_1.3mf"
 ],
@@ -1694,6 +1694,22 @@
 "printer": "X2D or H2D",
 "g": 4,
 "files": [
+"switch_parts_1.3mf"
+],
+"group": "3_switches"
+},
+{
+"id": "panel_screw_x8",
+"qty": 8,
+"size": [
+8.7,
+8.7,
+5.2
+],
+"printer": "X2D or H2D",
+"g": 1,
+"files": [
+"panel_screw_x8.3mf",
 "switch_parts_1.3mf"
 ],
 "group": "3_switches"
@@ -1928,12 +1944,12 @@
 "id": "glare_shield_far_right",
 "qty": 1,
 "size": [
-165.9,
-143.3,
-114.5
+178.4,
+142.3,
+120.6
 ],
 "printer": "X2D or H2D",
-"g": 162,
+"g": 288,
 "files": [
 "glare_shield_X2D_1.3mf"
 ],
@@ -1944,11 +1960,11 @@
 "qty": 1,
 "size": [
 219.3,
-45.2,
-114.5
+42.7,
+120.6
 ],
 "printer": "X2D or H2D",
-"g": 169,
+"g": 200,
 "files": [
 "glare_shield_H2D_1.3mf"
 ],
@@ -1959,11 +1975,11 @@
 "qty": 1,
 "size": [
 176.8,
-17.0,
-114.5
+14.3,
+120.6
 ],
 "printer": "X2D or H2D",
-"g": 135,
+"g": 160,
 "files": [
 "glare_shield_X2D_1.3mf"
 ],
@@ -1974,11 +1990,11 @@
 "qty": 1,
 "size": [
 219.3,
-45.2,
-114.5
+42.7,
+120.6
 ],
 "printer": "X2D or H2D",
-"g": 169,
+"g": 200,
 "files": [
 "glare_shield_H2D_1.3mf"
 ],
@@ -1988,12 +2004,12 @@
 "id": "glare_shield_far_left",
 "qty": 1,
 "size": [
-165.8,
-143.3,
-114.5
+178.3,
+142.3,
+120.6
 ],
 "printer": "X2D or H2D",
-"g": 162,
+"g": 289,
 "files": [
 "glare_shield_X2D_2.3mf"
 ],
@@ -2290,10 +2306,10 @@
 "size": [
 85.0,
 230.0,
-266.0
+254.0
 ],
-"printer": "H2D",
-"g": 876,
+"printer": "X2D or H2D",
+"g": 841,
 "files": [
 "throttle_console.3mf"
 ],
@@ -2379,7 +2395,7 @@
 "qty": 1,
 "size": [
 31.0,
-157.0,
+151.0,
 1.4
 ],
 "printer": "X2D or H2D",

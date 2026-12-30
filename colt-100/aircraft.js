@@ -142,7 +142,7 @@ function startAircraft() {
   };
 
   const got = [0, 0];
-  const load = (name, i) => loadModel('aircraft/' + name, n => { got[i] = n; progress('aircraft', (got[0] + got[1]) / 11996040, got[0] + got[1]); });
+  const load = (name, i) => loadModel('aircraft/' + name, n => { got[i] = n; progress('aircraft', (got[0] + got[1]) / 12051648, got[0] + got[1]); });
   Promise.all(['outside.glb', 'cockpit.glb'].map(load)).then(models => {
     for (const {scene: model, animations, parser} of models) {
       for (const [o, ref] of parser.associations) if (ref && ref.nodes !== undefined && o.isObject3D) o.userData.part = parser.json.nodes[ref.nodes].name;
